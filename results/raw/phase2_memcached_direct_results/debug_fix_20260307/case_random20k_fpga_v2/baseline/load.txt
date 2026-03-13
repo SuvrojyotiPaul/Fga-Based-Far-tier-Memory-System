@@ -1,0 +1,21 @@
+Json file /home/paul/Memory project/phase2_memcached_direct/results/debug_fix_20260307/case_random20k_fpga_v2/baseline/load.json created...
+Writing results to stdout
+[RUN #1] Preparing benchmark client...
+[RUN #1] Launching threads now...
+[RUN #1 100%,   0 secs]  0 threads  1 conns:       20000 ops,       0 (avg:   21666) ops/sec, 0.00KB/sec (avg: 21.93MB/sec),  0.00 (avg:  0.04) msec latency
+
+Saving JSON output file: /home/paul/Memory project/phase2_memcached_direct/results/debug_fix_20260307/case_random20k_fpga_v2/baseline/load.json
+Json file closed.
+1         Threads
+1         Connections per thread
+20000     Requests per client
+
+
+ALL STATS
+============================================================================================================================
+Type         Ops/sec     Hits/sec   Misses/sec    Avg. Latency     p50 Latency     p99 Latency   p99.9 Latency       KB/sec 
+----------------------------------------------------------------------------------------------------------------------------
+Sets        21666.71          ---          ---         0.04630         0.04700         0.07900         0.50300     22459.00 
+Gets            0.00         0.00         0.00             ---             ---             ---             ---         0.00 
+Waits           0.00          ---          ---             ---             ---             ---             ---          --- 
+Totals      21666.71         0.00         0.00         0.04630         0.04700         0.07900         0.50300     22459.00 

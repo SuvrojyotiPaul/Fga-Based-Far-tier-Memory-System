@@ -1,0 +1,170 @@
+Running EBC vs. FusedEBC scaling experiment
+W0306 09:06:58.313000 6863 torch/fx/_symbolic_trace.py:53] is_fx_tracing will return true for both fx.symbolic_trace and torch.export. Please use is_fx_tracing_symbolic_tracing() for specifically fx.symbolic_trace or torch.compiler.is_compiling() for specifically torch.export/compile.
+EBC num_tables = 10, num_embeddings = 4, embedding_dim = 4:
+ebc_time = 0.020934918333371872 sec, fused_ebc_time = 0.006707146666637224 sec, speedup = 3.121285305643697
+EBC num_tables = 10, num_embeddings = 4, embedding_dim = 8:
+ebc_time = 0.021790722999943075 sec, fused_ebc_time = 0.006665054333401106 sec, speedup = 3.2693991541436542
+EBC num_tables = 10, num_embeddings = 4, embedding_dim = 16:
+ebc_time = 0.022213735666734163 sec, fused_ebc_time = 0.006841640000023593 sec, speedup = 3.2468436904978284
+EBC num_tables = 10, num_embeddings = 4, embedding_dim = 32:
+ebc_time = 0.022149061666671816 sec, fused_ebc_time = 0.007207661333344125 sec, speedup = 3.072988677229561
+EBC num_tables = 10, num_embeddings = 4, embedding_dim = 64:
+ebc_time = 0.023631424000086554 sec, fused_ebc_time = 0.007819785000037882 sec, speedup = 3.022004313414253
+EBC num_tables = 10, num_embeddings = 4, embedding_dim = 128:
+ebc_time = 0.02346431399996618 sec, fused_ebc_time = 0.008956077333323265 sec, speedup = 2.6199320446532424
+EBC num_tables = 10, num_embeddings = 8, embedding_dim = 4:
+ebc_time = 0.022929110333279823 sec, fused_ebc_time = 0.006957857333342569 sec, speedup = 3.295426915898638
+EBC num_tables = 10, num_embeddings = 8, embedding_dim = 8:
+ebc_time = 0.022075424333403742 sec, fused_ebc_time = 0.006902612333381815 sec, speedup = 3.198126052457631
+EBC num_tables = 10, num_embeddings = 8, embedding_dim = 16:
+ebc_time = 0.022526119000076505 sec, fused_ebc_time = 0.007638567333363729 sec, speedup = 2.9489978967242902
+EBC num_tables = 10, num_embeddings = 8, embedding_dim = 32:
+ebc_time = 0.02235200133335032 sec, fused_ebc_time = 0.006709055666685042 sec, speedup = 3.331616615486288
+EBC num_tables = 10, num_embeddings = 8, embedding_dim = 64:
+ebc_time = 0.025905381999943227 sec, fused_ebc_time = 0.007277504333236114 sec, speedup = 3.559651882532619
+EBC num_tables = 10, num_embeddings = 8, embedding_dim = 128:
+ebc_time = 0.022946058999953795 sec, fused_ebc_time = 0.010348296000074697 sec, speedup = 2.217375594956712
+EBC num_tables = 10, num_embeddings = 16, embedding_dim = 4:
+ebc_time = 0.022840107666676584 sec, fused_ebc_time = 0.006490215333315064 sec, speedup = 3.519160227155413
+EBC num_tables = 10, num_embeddings = 16, embedding_dim = 8:
+ebc_time = 0.02248810100005964 sec, fused_ebc_time = 0.006519595666683624 sec, speedup = 3.4493091519429835
+EBC num_tables = 10, num_embeddings = 16, embedding_dim = 16:
+ebc_time = 0.02206539066658782 sec, fused_ebc_time = 0.00680874366662465 sec, speedup = 3.240743336358624
+EBC num_tables = 10, num_embeddings = 16, embedding_dim = 32:
+ebc_time = 0.022870419333382113 sec, fused_ebc_time = 0.006782994999942578 sec, speedup = 3.3717287619371272
+EBC num_tables = 10, num_embeddings = 16, embedding_dim = 64:
+ebc_time = 0.023150930333258657 sec, fused_ebc_time = 0.007478720333210731 sec, speedup = 3.0955737481521255
+EBC num_tables = 10, num_embeddings = 16, embedding_dim = 128:
+ebc_time = 0.023614802000035223 sec, fused_ebc_time = 0.008822026000037416 sec, speedup = 2.67680031774278
+EBC num_tables = 10, num_embeddings = 32, embedding_dim = 4:
+ebc_time = 0.023288497333396663 sec, fused_ebc_time = 0.006686076999964523 sec, speedup = 3.4831332833169935
+EBC num_tables = 10, num_embeddings = 32, embedding_dim = 8:
+ebc_time = 0.023037250000015774 sec, fused_ebc_time = 0.006789211333398271 sec, speedup = 3.393214449915306
+EBC num_tables = 10, num_embeddings = 32, embedding_dim = 16:
+ebc_time = 0.023314850999971288 sec, fused_ebc_time = 0.006979019999941253 sec, speedup = 3.3407055718664718
+EBC num_tables = 10, num_embeddings = 32, embedding_dim = 32:
+ebc_time = 0.02374473266665215 sec, fused_ebc_time = 0.006979695333332832 sec, speedup = 3.4019726553471137
+EBC num_tables = 10, num_embeddings = 32, embedding_dim = 64:
+ebc_time = 0.024104049000015948 sec, fused_ebc_time = 0.007775272333371201 sec, speedup = 3.1000906420424914
+EBC num_tables = 10, num_embeddings = 32, embedding_dim = 128:
+ebc_time = 0.024318489333306086 sec, fused_ebc_time = 0.008845400000078977 sec, speedup = 2.749280906809071
+EBC num_tables = 10, num_embeddings = 64, embedding_dim = 4:
+ebc_time = 0.02385343066665276 sec, fused_ebc_time = 0.007097635666620287 sec, speedup = 3.360757270034847
+EBC num_tables = 10, num_embeddings = 64, embedding_dim = 8:
+ebc_time = 0.024117714666696582 sec, fused_ebc_time = 0.007021530999963943 sec, speedup = 3.4348227853470177
+EBC num_tables = 10, num_embeddings = 64, embedding_dim = 16:
+ebc_time = 0.024365819333297623 sec, fused_ebc_time = 0.007282021000113066 sec, speedup = 3.3460243156287657
+EBC num_tables = 10, num_embeddings = 64, embedding_dim = 32:
+ebc_time = 0.02449074466668814 sec, fused_ebc_time = 0.007380685000043741 sec, speedup = 3.3182210955409963
+EBC num_tables = 10, num_embeddings = 64, embedding_dim = 64:
+ebc_time = 0.024487392333412572 sec, fused_ebc_time = 0.007863064333378134 sec, speedup = 3.1142301900628464
+EBC num_tables = 10, num_embeddings = 64, embedding_dim = 128:
+ebc_time = 0.025214896333333552 sec, fused_ebc_time = 0.009413150999913947 sec, speedup = 2.6786881814138606
+EBC num_tables = 10, num_embeddings = 128, embedding_dim = 4:
+ebc_time = 0.026013126666687942 sec, fused_ebc_time = 0.006996574000064963 sec, speedup = 3.7179806383018903
+EBC num_tables = 10, num_embeddings = 128, embedding_dim = 8:
+ebc_time = 0.02489196700010628 sec, fused_ebc_time = 0.00708587933331728 sec, speedup = 3.512897387776009
+EBC num_tables = 10, num_embeddings = 128, embedding_dim = 16:
+ebc_time = 0.024942859333350498 sec, fused_ebc_time = 0.007243653999921662 sec, speedup = 3.4434084418748117
+EBC num_tables = 10, num_embeddings = 128, embedding_dim = 32:
+ebc_time = 0.025314118999934482 sec, fused_ebc_time = 0.007368532666608492 sec, speedup = 3.4354355399208387
+EBC num_tables = 10, num_embeddings = 128, embedding_dim = 64:
+ebc_time = 0.026028422000005474 sec, fused_ebc_time = 0.00863054100007806 sec, speedup = 3.015850570638626
+EBC num_tables = 10, num_embeddings = 128, embedding_dim = 128:
+ebc_time = 0.027234510333376722 sec, fused_ebc_time = 0.010280781333297758 sec, speedup = 2.649070090146614
+EBC num_tables = 10, num_embeddings = 256, embedding_dim = 4:
+ebc_time = 0.025571395333372493 sec, fused_ebc_time = 0.007600735333274618 sec, speedup = 3.364331766878612
+EBC num_tables = 10, num_embeddings = 256, embedding_dim = 8:
+ebc_time = 0.025880123333384592 sec, fused_ebc_time = 0.007860503666809867 sec, speedup = 3.29242557861281
+EBC num_tables = 10, num_embeddings = 256, embedding_dim = 16:
+ebc_time = 0.029100308999886693 sec, fused_ebc_time = 0.007720446000045437 sec, speedup = 3.7692523203601747
+EBC num_tables = 10, num_embeddings = 256, embedding_dim = 32:
+ebc_time = 0.026135723333330436 sec, fused_ebc_time = 0.007969434666695937 sec, speedup = 3.2794952749347392
+EBC num_tables = 10, num_embeddings = 256, embedding_dim = 64:
+ebc_time = 0.02720759800005605 sec, fused_ebc_time = 0.009167491333300859 sec, speedup = 2.9678346028236327
+EBC num_tables = 10, num_embeddings = 256, embedding_dim = 128:
+ebc_time = 0.029131388999985575 sec, fused_ebc_time = 0.011555921333335087 sec, speedup = 2.52090579017278
+EBC num_tables = 10, num_embeddings = 1024, embedding_dim = 4:
+ebc_time = 0.026581552666660475 sec, fused_ebc_time = 0.008515626999951564 sec, speedup = 3.1215026993093598
+EBC num_tables = 10, num_embeddings = 1024, embedding_dim = 8:
+ebc_time = 0.027231880333298857 sec, fused_ebc_time = 0.008481707000025077 sec, speedup = 3.21066034622728
+EBC num_tables = 10, num_embeddings = 1024, embedding_dim = 16:
+ebc_time = 0.027297276000050868 sec, fused_ebc_time = 0.008655638000012308 sec, speedup = 3.153698895449654
+EBC num_tables = 10, num_embeddings = 1024, embedding_dim = 32:
+ebc_time = 0.02864076866664315 sec, fused_ebc_time = 0.009133594333434303 sec, speedup = 3.13576097438455
+EBC num_tables = 10, num_embeddings = 1024, embedding_dim = 64:
+ebc_time = 0.030698540333332858 sec, fused_ebc_time = 0.010936301333382895 sec, speedup = 2.807031316851706
+EBC num_tables = 10, num_embeddings = 1024, embedding_dim = 128:
+ebc_time = 0.03530261033332257 sec, fused_ebc_time = 0.01490447733340261 sec, speedup = 2.368590963884755
+EBC num_tables = 10, num_embeddings = 2048, embedding_dim = 4:
+ebc_time = 0.02686476433336793 sec, fused_ebc_time = 0.008974143666743354 sec, speedup = 2.993574131526796
+EBC num_tables = 10, num_embeddings = 2048, embedding_dim = 8:
+ebc_time = 0.027985551666536896 sec, fused_ebc_time = 0.008864327999996627 sec, speedup = 3.1570979398040713
+EBC num_tables = 10, num_embeddings = 2048, embedding_dim = 16:
+ebc_time = 0.02856384833323015 sec, fused_ebc_time = 0.008996958999963075 sec, speedup = 3.174833666947619
+EBC num_tables = 10, num_embeddings = 2048, embedding_dim = 32:
+ebc_time = 0.029574330999973125 sec, fused_ebc_time = 0.009818400666669428 sec, speedup = 3.012133238804284
+EBC num_tables = 10, num_embeddings = 2048, embedding_dim = 64:
+ebc_time = 0.033427872333277264 sec, fused_ebc_time = 0.012289082333381884 sec, speedup = 2.7201276243771497
+EBC num_tables = 10, num_embeddings = 2048, embedding_dim = 128:
+ebc_time = 0.05807006000001517 sec, fused_ebc_time = 0.020366983333360622 sec, speedup = 2.8511861108511747
+EBC num_tables = 10, num_embeddings = 4096, embedding_dim = 4:
+ebc_time = 0.027474211333355925 sec, fused_ebc_time = 0.009115505000030074 sec, speedup = 3.0140086954332515
+EBC num_tables = 10, num_embeddings = 4096, embedding_dim = 8:
+ebc_time = 0.02855912233341466 sec, fused_ebc_time = 0.008942109333247572 sec, speedup = 3.193779148643291
+EBC num_tables = 10, num_embeddings = 4096, embedding_dim = 16:
+ebc_time = 0.029359588333363718 sec, fused_ebc_time = 0.009808971999973437 sec, speedup = 2.9931361139009494
+EBC num_tables = 10, num_embeddings = 4096, embedding_dim = 32:
+ebc_time = 0.03166888666669365 sec, fused_ebc_time = 0.010964890333373964 sec, speedup = 2.8882082450293822
+EBC num_tables = 10, num_embeddings = 4096, embedding_dim = 64:
+ebc_time = 0.05131143899999794 sec, fused_ebc_time = 0.015689811333383357 sec, speedup = 3.270366858447948
+EBC num_tables = 10, num_embeddings = 4096, embedding_dim = 128:
+ebc_time = 0.09441602600001413 sec, fused_ebc_time = 0.02972796200007603 sec, speedup = 3.176000628626095
+EBC num_tables = 10, num_embeddings = 8192, embedding_dim = 4:
+ebc_time = 0.028854021333321118 sec, fused_ebc_time = 0.009314416999965639 sec, speedup = 3.0977807127840165
+EBC num_tables = 10, num_embeddings = 8192, embedding_dim = 8:
+ebc_time = 0.029386152333321054 sec, fused_ebc_time = 0.0101183746667175 sec, speedup = 2.904236431368894
+EBC num_tables = 10, num_embeddings = 8192, embedding_dim = 16:
+ebc_time = 0.03269566666669258 sec, fused_ebc_time = 0.011745451000024332 sec, speedup = 2.7836876307793417
+EBC num_tables = 10, num_embeddings = 8192, embedding_dim = 32:
+ebc_time = 0.04836694700005258 sec, fused_ebc_time = 0.013125656999894394 sec, speedup = 3.6849162674631626
+EBC num_tables = 10, num_embeddings = 8192, embedding_dim = 64:
+ebc_time = 0.08574828266675165 sec, fused_ebc_time = 0.020772419999957492 sec, speedup = 4.127987141937584
+EBC num_tables = 10, num_embeddings = 8192, embedding_dim = 128:
+ebc_time = 0.1649315489999784 sec, fused_ebc_time = 0.036968706333406466 sec, speedup = 4.461382757419871
+EBC num_tables = 100, num_embeddings = 4, embedding_dim = 4:
+ebc_time = 0.18644635033335058 sec, fused_ebc_time = 0.03486125299999306 sec, speedup = 5.3482400742563
+EBC num_tables = 100, num_embeddings = 4, embedding_dim = 8:
+ebc_time = 0.2192645463332307 sec, fused_ebc_time = 0.035876205999860154 sec, speedup = 6.111698275288234
+EBC num_tables = 100, num_embeddings = 4, embedding_dim = 16:
+ebc_time = 0.19014232966666592 sec, fused_ebc_time = 0.036276403666609745 sec, speedup = 5.241487866717079
+EBC num_tables = 100, num_embeddings = 4, embedding_dim = 32:
+ebc_time = 0.19075794700006554 sec, fused_ebc_time = 0.0377547626666607 sec, speedup = 5.05255320194382
+EBC num_tables = 100, num_embeddings = 4, embedding_dim = 64:
+ebc_time = 0.1987428426666611 sec, fused_ebc_time = 0.04326599466670208 sec, speedup = 4.593511467785935
+EBC num_tables = 100, num_embeddings = 4, embedding_dim = 128:
+ebc_time = 0.21014525200007483 sec, fused_ebc_time = 0.06263076166669634 sec, speedup = 3.35530410947914
+EBC num_tables = 100, num_embeddings = 8, embedding_dim = 4:
+ebc_time = 0.1924144313332666 sec, fused_ebc_time = 0.03548394766653473 sec, speedup = 5.422576798430311
+EBC num_tables = 100, num_embeddings = 8, embedding_dim = 8:
+ebc_time = 0.19180198300008064 sec, fused_ebc_time = 0.036114742999946735 sec, speedup = 5.310905382889296
+EBC num_tables = 100, num_embeddings = 8, embedding_dim = 16:
+ebc_time = 0.19356883899990862 sec, fused_ebc_time = 0.03647841366660032 sec, speedup = 5.306394098412796
+EBC num_tables = 100, num_embeddings = 8, embedding_dim = 32:
+ebc_time = 0.19727550333330632 sec, fused_ebc_time = 0.03819912566670306 sec, speedup = 5.164398396303216
+EBC num_tables = 100, num_embeddings = 8, embedding_dim = 64:
+ebc_time = 0.20424099933332704 sec, fused_ebc_time = 0.046124864333402606 sec, speedup = 4.428002169437716
+EBC num_tables = 100, num_embeddings = 8, embedding_dim = 128:
+ebc_time = 0.21093445866661872 sec, fused_ebc_time = 0.061030228666595576 sec, speedup = 3.4562292043659353
+EBC num_tables = 100, num_embeddings = 16, embedding_dim = 4:
+ebc_time = 0.20165608199992371 sec, fused_ebc_time = 0.036866087999972784 sec, speedup = 5.46996149957849
+EBC num_tables = 100, num_embeddings = 16, embedding_dim = 8:
+ebc_time = 0.19995003866658104 sec, fused_ebc_time = 0.03663041633330977 sec, speedup = 5.45857947251222
+EBC num_tables = 100, num_embeddings = 16, embedding_dim = 16:
+ebc_time = 0.2309073513332199 sec, fused_ebc_time = 0.037148951333316894 sec, speedup = 6.215716542343728
+EBC num_tables = 100, num_embeddings = 16, embedding_dim = 32:
+ebc_time = 0.20167692299999848 sec, fused_ebc_time = 0.03820031533329408 sec, speedup = 5.279457021241493
+EBC num_tables = 100, num_embeddings = 16, embedding_dim = 64:
+ebc_time = 0.20646772999998575 sec, fused_ebc_time = 0.04455920433330599 sec, speedup = 4.633559622285725
+EBC num_tables = 100, num_embeddings = 16, embedding_dim = 128:
+ebc_time = 0.21665450766651398 sec, fused_ebc_time = 0.06333049700007602 sec, speedup = 3.421013854766589

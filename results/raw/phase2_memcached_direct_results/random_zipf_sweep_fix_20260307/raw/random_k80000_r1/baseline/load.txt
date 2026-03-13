@@ -1,0 +1,21 @@
+Json file /home/paul/Memory project/phase2_memcached_direct/results/random_zipf_sweep_fix_20260307/raw/random_k80000_r1/baseline/load.json created...
+Writing results to stdout
+[RUN #1] Preparing benchmark client...
+[RUN #1] Launching threads now...
+[RUN #1 29%,   1 secs]  1 threads  1 conns:       23091 ops,   23090 (avg:   23090) ops/sec, 23.38MB/sec (avg: 23.38MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 58%,   2 secs]  1 threads  1 conns:       46237 ops,   23144 (avg:   23117) ops/sec, 23.44MB/sec (avg: 23.41MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 87%,   3 secs]  1 threads  1 conns:       69300 ops,   23060 (avg:   23098) ops/sec, 23.36MB/sec (avg: 23.39MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 100%,   3 secs]  0 threads  1 conns:       80000 ops,   23060 (avg:   23233) ops/sec, 23.36MB/sec (avg: 23.53MB/sec),  0.04 (avg:  0.04) msec latency
+
+Saving JSON output file: /home/paul/Memory project/phase2_memcached_direct/results/random_zipf_sweep_fix_20260307/raw/random_k80000_r1/baseline/load.json
+Json file closed.
+1         Threads
+1         Connections per thread
+80000     Requests per client
+
+
+ALL STATS
+============================================================================================================================
+Type         Ops/sec     Hits/sec   Misses/sec    Avg. Latency     p50 Latency     p99 Latency   p99.9 Latency       KB/sec 
+----------------------------------------------------------------------------------------------------------------------------
+Sets        23233.35          ---          ---         0.04214         0.04700         0.06300         0.48700     24092.38 
+Gets            0.00         0.00         0.00             ---             ---             ---             ---         0.00 
+Waits           0.00          ---          ---             ---             ---             ---             ---          --- 
+Totals      23233.35         0.00         0.00         0.04214         0.04700         0.06300         0.48700     24092.38 

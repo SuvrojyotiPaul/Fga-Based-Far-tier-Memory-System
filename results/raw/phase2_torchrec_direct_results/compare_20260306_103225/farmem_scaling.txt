@@ -1,0 +1,217 @@
+Running EBC vs. FusedEBC scaling experiment
+[farmem_direct] FPGA-backed pager allocator enabled
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+W0306 10:33:02.539000 8447 torch/fx/_symbolic_trace.py:53] is_fx_tracing will return true for both fx.symbolic_trace and torch.export. Please use is_fx_tracing_symbolic_tracing() for specifically fx.symbolic_trace or torch.compiler.is_compiling() for specifically torch.export/compile.
+EBC num_tables = 10, num_embeddings = 4, embedding_dim = 4:
+ebc_time = 0.02270669500042762 sec, fused_ebc_time = 0.006934083333362651 sec, speedup = 3.2746498576353447
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 4, embedding_dim = 8:
+ebc_time = 0.022853896333496476 sec, fused_ebc_time = 0.007242989666641127 sec, speedup = 3.1553125691665898
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 4, embedding_dim = 16:
+ebc_time = 0.02254899433319224 sec, fused_ebc_time = 0.007374081000004177 sec, speedup = 3.057871798964436
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 4, embedding_dim = 32:
+ebc_time = 0.022680132333031604 sec, fused_ebc_time = 0.0075011913331763935 sec, speedup = 3.023537372353314
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 4, embedding_dim = 64:
+ebc_time = 0.02343704433314997 sec, fused_ebc_time = 0.0077809506668321165 sec, speedup = 3.0121055044154352
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 4, embedding_dim = 128:
+ebc_time = 0.023727954666658963 sec, fused_ebc_time = 0.009556446000412203 sec, speedup = 2.4829266722833463
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 8, embedding_dim = 4:
+ebc_time = 0.02484433833372653 sec, fused_ebc_time = 0.0074084889996205066 sec, speedup = 3.3534960145043287
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 8, embedding_dim = 8:
+ebc_time = 0.023594674667037907 sec, fused_ebc_time = 0.0075733366666099755 sec, speedup = 3.115492642901283
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 8, embedding_dim = 16:
+ebc_time = 0.024927891333087853 sec, fused_ebc_time = 0.00676674433361768 sec, speedup = 3.683882544408286
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 8, embedding_dim = 32:
+ebc_time = 0.02480781166680875 sec, fused_ebc_time = 0.0074712989996138885 sec, speedup = 3.3204147857140773
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 8, embedding_dim = 64:
+ebc_time = 0.024518553666590986 sec, fused_ebc_time = 0.007526357666392869 sec, speedup = 3.257691801716076
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 8, embedding_dim = 128:
+ebc_time = 0.024151586332967174 sec, fused_ebc_time = 0.009412783000091926 sec, speedup = 2.565828441251786
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 16, embedding_dim = 4:
+ebc_time = 0.024487660666333493 sec, fused_ebc_time = 0.00921348100018804 sec, speedup = 2.6578076913420365
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 16, embedding_dim = 8:
+ebc_time = 0.024912573000316723 sec, fused_ebc_time = 0.0073328753326980705 sec, speedup = 3.3973812276923505
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 16, embedding_dim = 16:
+ebc_time = 0.024578174999987823 sec, fused_ebc_time = 0.007604137333449519 sec, speedup = 3.232210824477344
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 16, embedding_dim = 32:
+ebc_time = 0.024855512666969542 sec, fused_ebc_time = 0.007600808000158092 sec, speedup = 3.2701145281465553
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 16, embedding_dim = 64:
+ebc_time = 0.025739977999971114 sec, fused_ebc_time = 0.0081092959999296 sec, speedup = 3.1741322551544022
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 16, embedding_dim = 128:
+ebc_time = 0.025323772666221583 sec, fused_ebc_time = 0.009727858999819242 sec, speedup = 2.6032215996029686
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 32, embedding_dim = 4:
+ebc_time = 0.025460242000311457 sec, fused_ebc_time = 0.00736614266649364 sec, speedup = 3.456387305139013
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 32, embedding_dim = 8:
+ebc_time = 0.02469106066655513 sec, fused_ebc_time = 0.007471369667049051 sec, speedup = 3.3047569276956015
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 32, embedding_dim = 16:
+ebc_time = 0.024493551000280906 sec, fused_ebc_time = 0.007051788333531779 sec, speedup = 3.473381480242713
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 32, embedding_dim = 32:
+ebc_time = 0.025037495666765608 sec, fused_ebc_time = 0.008492396999827179 sec, speedup = 2.9482248259561024
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 32, embedding_dim = 64:
+ebc_time = 0.026247512000130275 sec, fused_ebc_time = 0.008205373999771837 sec, speedup = 3.198819700462176
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 32, embedding_dim = 128:
+ebc_time = 0.02763706666670866 sec, fused_ebc_time = 0.010355286000049091 sec, speedup = 2.6688849218242394
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 64, embedding_dim = 4:
+ebc_time = 0.026280151000113012 sec, fused_ebc_time = 0.007521678000254421 sec, speedup = 3.493921303095411
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 64, embedding_dim = 8:
+ebc_time = 0.026970621666502364 sec, fused_ebc_time = 0.007857799333578441 sec, speedup = 3.4323377986060053
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 64, embedding_dim = 16:
+ebc_time = 0.02553681066668408 sec, fused_ebc_time = 0.007417522000044603 sec, speedup = 3.4427684429558174
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 64, embedding_dim = 32:
+ebc_time = 0.026980957999815775 sec, fused_ebc_time = 0.008080288999735785 sec, speedup = 3.3391080443654944
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 64, embedding_dim = 64:
+ebc_time = 0.029120486666821915 sec, fused_ebc_time = 0.009090141999877233 sec, speedup = 3.2035238467358598
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 64, embedding_dim = 128:
+ebc_time = 0.02814203933303361 sec, fused_ebc_time = 0.009801191666762557 sec, speedup = 2.8712875219518317
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 128, embedding_dim = 4:
+ebc_time = 0.02739432266662334 sec, fused_ebc_time = 0.007767564999691483 sec, speedup = 3.526758085411761
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 128, embedding_dim = 8:
+ebc_time = 0.02652531599960639 sec, fused_ebc_time = 0.007610073333125911 sec, speedup = 3.48555327110243
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 128, embedding_dim = 16:
+ebc_time = 0.02690639066683313 sec, fused_ebc_time = 0.0076295356663346565 sec, speedup = 3.526609199241002
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 128, embedding_dim = 32:
+ebc_time = 0.026967920999898826 sec, fused_ebc_time = 0.008131947999875896 sec, speedup = 3.316292848934891
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 128, embedding_dim = 64:
+ebc_time = 0.028071220666788577 sec, fused_ebc_time = 0.009331418666988611 sec, speedup = 3.0082479061940517
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 128, embedding_dim = 128:
+ebc_time = 0.02982154966654586 sec, fused_ebc_time = 0.011428880667153862 sec, speedup = 2.6093149919967034
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 256, embedding_dim = 4:
+ebc_time = 0.027516823666701384 sec, fused_ebc_time = 0.008149640999969657 sec, speedup = 3.376446111773983
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 256, embedding_dim = 8:
+ebc_time = 0.02820156699999643 sec, fused_ebc_time = 0.008328922000146122 sec, speedup = 3.385980442547267
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 256, embedding_dim = 16:
+ebc_time = 0.02804740533307874 sec, fused_ebc_time = 0.00832219433383822 sec, speedup = 3.3701935100262426
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 256, embedding_dim = 32:
+ebc_time = 0.027828710000600648 sec, fused_ebc_time = 0.008529225999761062 sec, speedup = 3.262747405377726
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 256, embedding_dim = 64:
+ebc_time = 0.03228234766629612 sec, fused_ebc_time = 0.010303207999641018 sec, speedup = 3.133232646319563
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 256, embedding_dim = 128:
+ebc_time = 0.0328569513333908 sec, fused_ebc_time = 0.01239810899975661 sec, speedup = 2.650158288980668
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 1024, embedding_dim = 4:
+ebc_time = 0.027728068999749667 sec, fused_ebc_time = 0.009072564666894323 sec, speedup = 3.056254765637444
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 1024, embedding_dim = 8:
+ebc_time = 0.029787002000072487 sec, fused_ebc_time = 0.00917395066608151 sec, speedup = 3.246911072914618
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 1024, embedding_dim = 16:
+ebc_time = 0.030342539666283603 sec, fused_ebc_time = 0.009447168333281297 sec, speedup = 3.211813169390694
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 1024, embedding_dim = 32:
+ebc_time = 0.03168853699996058 sec, fused_ebc_time = 0.01007780833333527 sec, speedup = 3.144387743031545
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 1024, embedding_dim = 64:
+ebc_time = 0.03484187666648116 sec, fused_ebc_time = 0.012678473999888714 sec, speedup = 2.748112798652818
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 1024, embedding_dim = 128:
+ebc_time = 0.047261240666860736 sec, fused_ebc_time = 0.01787375166622951 sec, speedup = 2.644170152378007
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 2048, embedding_dim = 4:
+ebc_time = 0.02782358833307323 sec, fused_ebc_time = 0.009764013000070312 sec, speedup = 2.849605826300402
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 2048, embedding_dim = 8:
+ebc_time = 0.02911392233333269 sec, fused_ebc_time = 0.00931293399965701 sec, speedup = 3.1261815378918114
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 2048, embedding_dim = 16:
+ebc_time = 0.031175346333535952 sec, fused_ebc_time = 0.009871893666665224 sec, speedup = 3.157990491612248
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 2048, embedding_dim = 32:
+ebc_time = 0.033025478000126895 sec, fused_ebc_time = 0.010746698333302144 sec, speedup = 3.073081329340631
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 2048, embedding_dim = 64:
+ebc_time = 0.0398056556668962 sec, fused_ebc_time = 0.013705647000278987 sec, speedup = 2.904325178233901
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection

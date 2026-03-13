@@ -1,0 +1,21 @@
+Json file /home/paul/Memory project/phase2_memcached_direct/results/locality_memcached_zipf_exp_sweep_20260307/cases/zipf_1.2_k20000/baseline/run.json created...
+Writing results to stdout
+[RUN #1] Preparing benchmark client...
+[RUN #1] Launching threads now...
+[RUN #1 10%,   1 secs]  1 threads  1 conns:       24080 ops,   24079 (avg:   24079) ops/sec, 24.59MB/sec (avg: 24.59MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 20%,   2 secs]  1 threads  1 conns:       48143 ops,   24060 (avg:   24070) ops/sec, 24.57MB/sec (avg: 24.58MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 30%,   3 secs]  1 threads  1 conns:       72113 ops,   23967 (avg:   24035) ops/sec, 24.47MB/sec (avg: 24.54MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 40%,   4 secs]  1 threads  1 conns:       96147 ops,   24031 (avg:   24034) ops/sec, 24.54MB/sec (avg: 24.54MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 50%,   5 secs]  1 threads  1 conns:      119496 ops,   23346 (avg:   23897) ops/sec, 23.84MB/sec (avg: 24.40MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 60%,   6 secs]  1 threads  1 conns:      142891 ops,   23392 (avg:   23813) ops/sec, 23.88MB/sec (avg: 24.31MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 70%,   7 secs]  1 threads  1 conns:      166423 ops,   23529 (avg:   23772) ops/sec, 24.02MB/sec (avg: 24.27MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 80%,   8 secs]  1 threads  1 conns:      190202 ops,   23776 (avg:   23773) ops/sec, 24.28MB/sec (avg: 24.27MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 90%,   9 secs]  1 threads  1 conns:      213855 ops,   23650 (avg:   23759) ops/sec, 24.15MB/sec (avg: 24.26MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 100%,  10 secs]  0 threads  1 conns:      237484 ops,   23650 (avg:   23748) ops/sec, 24.15MB/sec (avg: 24.25MB/sec),  0.04 (avg:  0.04) msec latency
+
+Saving JSON output file: /home/paul/Memory project/phase2_memcached_direct/results/locality_memcached_zipf_exp_sweep_20260307/cases/zipf_1.2_k20000/baseline/run.json
+Json file closed.
+1         Threads
+1         Connections per thread
+10        Seconds
+
+
+ALL STATS
+============================================================================================================================
+Type         Ops/sec     Hits/sec   Misses/sec    Avg. Latency     p50 Latency     p99 Latency   p99.9 Latency       KB/sec 
+----------------------------------------------------------------------------------------------------------------------------
+Sets         2158.99          ---          ---         0.04160         0.04700         0.06300         0.09500      2232.57 
+Gets        21589.26     21589.26         0.00         0.03910         0.03900         0.06300         0.08700     22597.47 
+Waits           0.00          ---          ---             ---             ---             ---             ---          --- 
+Totals      23748.25     21589.26         0.00         0.03932         0.03900         0.06300         0.09500     24830.04 

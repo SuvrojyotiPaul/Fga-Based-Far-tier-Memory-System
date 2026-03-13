@@ -1,0 +1,4 @@
+workload_mib,num_embeddings,cap_mb,hotset_fraction,batch_size,num_batches,epochs,generated_batches,baseline_time_s,farmem_time_s,delta_pct,baseline_resident_mib,farmem_resident_mib,farmem_faults_total,farmem_faults_get,farmem_faults_zero,farmem_evictions,farmem_puts,farmem_bytes_put,source_run
+80.00,32768,16,1.0,128,64,3,-1,0.394096152,0.355764624,-9.726,80.039,15.875,18,9,0,9,9,36864,phase2_torchrec_direct/results/testA_all4_pointwise_80mb_20260307_081411
+160.00,65536,16,1.0,128,64,3,-1,0.416312379,0.415821218,-0.118,160.039,15.871,20,10,0,10,10,40960,phase2_torchrec_direct/results/testA_all4_shell_timeout_160mb_20260307_081847
+320.00,131072,16,1.0,128,64,3,-1,0.403583205,0.409299124,1.416,320.039,15.871,20,10,0,10,10,40960,phase2_torchrec_direct/results/testA_all4_shell_timeout_320mb_20260307_082019

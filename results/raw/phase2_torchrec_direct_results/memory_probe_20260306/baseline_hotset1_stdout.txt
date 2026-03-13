@@ -1,0 +1,6 @@
+bench_config mode=ebc_comparison_scaling device=cpu epochs=2 batch_size=64 num_batches=8 dense_features=1024 hotset_fraction=1.0
+Running EBC vs. FusedEBC scaling experiment
+EBC num_tables = 10, num_embeddings = 1024, embedding_dim = 32:
+ebc_time = 0.024847108999892953 sec, fused_ebc_time = 0.007630895500369661 sec, speedup = 3.2561196780494885
+EBC num_tables = 10, num_embeddings = 8192, embedding_dim = 32:
+ebc_time = 0.05026444150007592 sec, fused_ebc_time = 0.010725836499659636 sec, speedup = 4.686295703059707

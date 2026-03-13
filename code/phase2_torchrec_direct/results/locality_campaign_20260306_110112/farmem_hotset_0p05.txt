@@ -1,0 +1,54 @@
+bench_config mode=ebc_comparison_scaling device=cpu epochs=3 batch_size=64 num_batches=10 dense_features=1024 hotset_fraction=0.05
+Running EBC vs. FusedEBC scaling experiment
+ERR: Could not open device file(/dev/bus/usb/001/002): Permission denied
+[farmem_direct] FrontPanel open failed; disabling farmem allocator
+[farmem_direct_stats] faults_total=0 faults_get=0 faults_zero=0 faults_wp=0 evictions=0 puts=0 bytes_get=0 bytes_put=0 prefetched_pages=0 resident_cap_pages=4096 reserve_pages=32 high_watermark=4064 prefetch_pages=0 arena_pages=131072 handler_failed=0 use_fpga_io=1 writeprotect_enabled=0
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+W0306 11:06:08.772000 9868 torch/fx/_symbolic_trace.py:53] is_fx_tracing will return true for both fx.symbolic_trace and torch.export. Please use is_fx_tracing_symbolic_tracing() for specifically fx.symbolic_trace or torch.compiler.is_compiling() for specifically torch.export/compile.
+EBC num_tables = 10, num_embeddings = 1024, embedding_dim = 32:
+ebc_time = 0.029076157332989776 sec, fused_ebc_time = 0.008183042999614068 sec, speedup = 3.553220645957876
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 1024, embedding_dim = 64:
+ebc_time = 0.032082868999471735 sec, fused_ebc_time = 0.00975569633374107 sec, speedup = 3.2886293199297176
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 8192, embedding_dim = 32:
+ebc_time = 0.0628441496664891 sec, fused_ebc_time = 0.00937806700009484 sec, speedup = 6.7011836944493535
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 8192, embedding_dim = 64:
+ebc_time = 0.09147350599960191 sec, fused_ebc_time = 0.010895264333764013 sec, speedup = 8.39571241205493
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 32768, embedding_dim = 32:
+ebc_time = 0.17386875866638243 sec, fused_ebc_time = 0.011125635333276781 sec, speedup = 15.627759984757084
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 32768, embedding_dim = 64:
+ebc_time = 0.32500978600122227 sec, fused_ebc_time = 0.014438895332811322 sec, speedup = 22.509324883231308
+farmem_direct moved_weights=100 module=EmbeddingBagCollection
+farmem_direct moved_weights=100 module=FusedEmbeddingBagCollection
+EBC num_tables = 100, num_embeddings = 1024, embedding_dim = 32:
+ebc_time = 0.2943536006659997 sec, fused_ebc_time = 0.06888219033377634 sec, speedup = 4.273290370699255
+farmem_direct moved_weights=100 module=EmbeddingBagCollection
+farmem_direct moved_weights=100 module=FusedEmbeddingBagCollection
+EBC num_tables = 100, num_embeddings = 1024, embedding_dim = 64:
+ebc_time = 0.3244672683334405 sec, fused_ebc_time = 0.06889489266723103 sec, speedup = 4.709598284747298
+farmem_direct moved_weights=100 module=EmbeddingBagCollection
+farmem_direct moved_weights=100 module=FusedEmbeddingBagCollection
+EBC num_tables = 100, num_embeddings = 8192, embedding_dim = 32:
+ebc_time = 0.538895901333793 sec, fused_ebc_time = 0.07491065400002601 sec, speedup = 7.1938485723753764
+farmem_direct moved_weights=100 module=EmbeddingBagCollection
+farmem_direct moved_weights=100 module=FusedEmbeddingBagCollection
+EBC num_tables = 100, num_embeddings = 8192, embedding_dim = 64:
+ebc_time = 0.8104270640002748 sec, fused_ebc_time = 0.08921446800074288 sec, speedup = 9.084031796205144
+farmem_direct moved_weights=100 module=EmbeddingBagCollection
+farmem_direct moved_weights=100 module=FusedEmbeddingBagCollection
+EBC num_tables = 100, num_embeddings = 32768, embedding_dim = 32:
+ebc_time = 1.3435820726663223 sec, fused_ebc_time = 0.10490316366667685 sec, speedup = 12.807831772695334
+farmem_direct moved_weights=100 module=EmbeddingBagCollection
+farmem_direct moved_weights=100 module=FusedEmbeddingBagCollection
+EBC num_tables = 100, num_embeddings = 32768, embedding_dim = 64:
+ebc_time = 2.587279931666975 sec, fused_ebc_time = 0.15907305966599475 sec, speedup = 16.264727271226686

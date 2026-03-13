@@ -1,0 +1,4 @@
+case,keys,value_bytes,dataset_bytes,dataset_mib,cap_mb,cap_pages,load_ops_base,load_ops_farmem,load_delta_pct,run_ops_base,run_ops_farmem,run_delta_pct,run_p99_base,run_p99_farmem,run_p99_delta_pct,faults_total,faults_get,faults_zero,evictions,puts,bytes_get,bytes_put
+case_1,20000,1024,20480000,19.53,4,1024,48289.97,4390.06,-90.91,64864.23,2281.07,-96.48,0.119,7.391,6110.92,17143,5370,5483,9862,6182,21995520,25321472
+case_2,20000,1024,20480000,19.53,16,4096,48760.98,11757.64,-75.89,64082.06,5150.22,-91.96,0.119,6.047,4981.51,14861,3235,5483,4655,4654,13250560,19062784
+case_3,20000,1024,20480000,19.53,64,16384,49304.95,38265.38,-22.39,64949.94,64387.12,-0.87,0.119,0.119,0.00,10964,0,5482,0,0,0,0

@@ -1,0 +1,17 @@
+{
+  "workload_mib": 80.0,
+  "num_batches": 128,
+  "epochs": 3,
+  "generated_batches": -1,
+  "baseline_time_s": 0.3992334919894347,
+  "farmem_time_s": 0.3790179596641489,
+  "delta_pct": -5.063586279935842,
+  "baseline_resident_mib": 80.0390625,
+  "farmem_resident_mib": 15.875,
+  "farmem_faults_total": 18,
+  "farmem_faults_get": 9,
+  "farmem_faults_zero": 0,
+  "farmem_evictions": 9,
+  "farmem_puts": 9,
+  "farmem_bytes_put": 36864
+}

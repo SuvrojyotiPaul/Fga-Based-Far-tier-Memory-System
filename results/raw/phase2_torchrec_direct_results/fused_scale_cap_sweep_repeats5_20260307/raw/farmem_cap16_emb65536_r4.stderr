@@ -1,0 +1,4 @@
+ERR: Could not open device file(/dev/bus/usb/001/002): Permission denied
+[farmem_direct] FrontPanel open failed; disabling farmem allocator
+[farmem_direct_stats] faults_total=0 faults_get=0 faults_zero=0 faults_wp=0 evictions=0 puts=0 bytes_get=0 bytes_put=0 prefetched_pages=0 resident_cap_pages=4096 reserve_pages=32 high_watermark=4064 prefetch_pages=0 arena_pages=131072 handler_failed=0 use_fpga_io=1 writeprotect_enabled=0
+W0307 00:14:47.822000 12326 torch/fx/_symbolic_trace.py:53] is_fx_tracing will return true for both fx.symbolic_trace and torch.export. Please use is_fx_tracing_symbolic_tracing() for specifically fx.symbolic_trace or torch.compiler.is_compiling() for specifically torch.export/compile.

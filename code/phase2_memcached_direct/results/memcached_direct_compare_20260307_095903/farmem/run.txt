@@ -1,0 +1,50 @@
+Json file /home/paul/Memory project/phase2_memcached_direct/results/memcached_direct_compare_20260307_095903/farmem/run.json created...
+Writing results to stdout
+[RUN #1] Preparing benchmark client...
+[RUN #1] Launching threads now...
+Connection error: Connection reset by peer
+Maximum reconnection attempts (0) exceeded for Connection error, triggering thread restart.
+Thread 0 finished due to connection failures, requesting restart.
+Connection error: Connection reset by peer
+Maximum reconnection attempts (0) exceeded for Connection error, triggering thread restart.
+Thread 2 finished due to connection failures, requesting restart.
+Connection error: Connection reset by peer
+Maximum reconnection attempts (0) exceeded for Connection error, triggering thread restart.
+Thread 3 finished due to connection failures, requesting restart.
+Connection error: Connection reset by peer
+Maximum reconnection attempts (0) exceeded for Connection error, triggering thread restart.
+Thread 1 finished due to connection failures, requesting restart.
+Restarting thread 0 (restart #1)...
+Thread 0 restarted successfully.
+Restarting thread 1 (restart #1)...
+Thread 1 restarted successfully.
+Restarting thread 2 (restart #1)...
+Thread 2 restarted successfully.
+Restarting thread 3 (restart #1)...
+Thread 3 restarted successfully.
+[RUN #1 0%,   0 secs]  4 threads 20 conns:           0 ops,       0 (avg:       0) ops/sec, 0.00KB/sec (avg: 0.00KB/sec),  0.00 (avg:  0.00) msec latencyConnection error: Connection reset by peer
+Maximum reconnection attempts (0) exceeded for Connection error, triggering thread restart.
+Thread 0 finished due to connection failures, requesting restart.
+connection dropped.
+Maximum reconnection attempts (0) exceeded for Connection dropped, triggering thread restart.
+Thread 1 finished due to connection failures, requesting restart.
+connection dropped.
+Maximum reconnection attempts (0) exceeded for Connection dropped, triggering thread restart.
+Thread 2 finished due to connection failures, requesting restart.
+connection dropped.
+Maximum reconnection attempts (0) exceeded for Connection dropped, triggering thread restart.
+Thread 3 finished due to connection failures, requesting restart.
+Restarting thread 0 (restart #2)...
+Thread 0 restarted successfully.
+Restarting thread 1 (restart #2)...
+Thread 1 restarted successfully.
+Restarting thread 2 (restart #2)...
+Thread 2 restarted successfully.
+Restarting thread 3 (restart #2)...
+Thread 3 restarted successfully.
+[RUN #1 0%,   0 secs]  4 threads 20 conns:           0 ops,       0 (avg:       0) ops/sec, 0.00KB/sec (avg: 0.00KB/sec),  0.00 (avg:  0.00) msec latencyConnection error: Connection reset by peer
+Maximum reconnection attempts (0) exceeded for Connection error, triggering thread restart.
+Thread 0 finished due to connection failures, requesting restart.
+connection dropped.
+Maximum reconnection attempts (0) exceeded for Connection dropped, triggering thread restart.
+Thread 1 finished due to connection failures, requesting restart.

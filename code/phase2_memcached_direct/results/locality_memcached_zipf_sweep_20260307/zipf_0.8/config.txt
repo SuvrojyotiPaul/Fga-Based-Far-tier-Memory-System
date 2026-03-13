@@ -1,0 +1,17 @@
+repeats=3
+keys_list=20000 40000 80000
+zipf_exp=0.8
+data_size_bytes=1024
+farmem_resident_cap_mb=16
+farmem_arena_mb=512
+farmem_threshold_bytes=768
+farmem_reserve_pages=32
+farmem_prefetch_pages=0
+memcached_mem_mb=512
+run_time_s=10
+run_threads=1
+run_clients=1
+run_pipeline=1
+run_ratio=1:10
+load_timeout_s=300
+run_timeout_s=300

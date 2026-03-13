@@ -1,0 +1,21 @@
+Json file /home/paul/Memory project/phase2_memcached_direct/results/locality_memcached_zipf_sweep_20260307/zipf_0.8/raw/random_k80000_r1/baseline/load.json created...
+Writing results to stdout
+[RUN #1] Preparing benchmark client...
+[RUN #1] Launching threads now...
+[RUN #1 29%,   0 secs]  1 threads  1 conns:       22950 ops,   22950 (avg:   22950) ops/sec, 23.23MB/sec (avg: 23.23MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 59%,   2 secs]  1 threads  1 conns:       46991 ops,   24038 (avg:   23494) ops/sec, 24.35MB/sec (avg: 23.79MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 88%,   3 secs]  1 threads  1 conns:       70485 ops,   23491 (avg:   23493) ops/sec, 23.79MB/sec (avg: 23.79MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 100%,   3 secs]  0 threads  1 conns:       80000 ops,   23491 (avg:   23428) ops/sec, 23.79MB/sec (avg: 23.73MB/sec),  0.04 (avg:  0.04) msec latency
+
+Saving JSON output file: /home/paul/Memory project/phase2_memcached_direct/results/locality_memcached_zipf_sweep_20260307/zipf_0.8/raw/random_k80000_r1/baseline/load.json
+Json file closed.
+1         Threads
+1         Connections per thread
+80000     Requests per client
+
+
+ALL STATS
+============================================================================================================================
+Type         Ops/sec     Hits/sec   Misses/sec    Avg. Latency     p50 Latency     p99 Latency   p99.9 Latency       KB/sec 
+----------------------------------------------------------------------------------------------------------------------------
+Sets        23428.72          ---          ---         0.04144         0.04700         0.06300         0.47900     24294.97 
+Gets            0.00         0.00         0.00             ---             ---             ---             ---         0.00 
+Waits           0.00          ---          ---             ---             ---             ---             ---          --- 
+Totals      23428.72         0.00         0.00         0.04144         0.04700         0.06300         0.47900     24294.97 

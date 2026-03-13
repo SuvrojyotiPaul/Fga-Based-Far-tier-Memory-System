@@ -1,0 +1,7 @@
+bench_config mode=ebc_comparison_scaling device=cpu epochs=2 batch_size=64 num_batches=8 dense_features=1024 hotset_fraction=0.25
+Running EBC vs. FusedEBC scaling experiment
+W0306 11:31:34.389000 10926 torch/fx/_symbolic_trace.py:53] is_fx_tracing will return true for both fx.symbolic_trace and torch.export. Please use is_fx_tracing_symbolic_tracing() for specifically fx.symbolic_trace or torch.compiler.is_compiling() for specifically torch.export/compile.
+EBC num_tables = 10, num_embeddings = 1024, embedding_dim = 32:
+ebc_time = 0.02143052399969747 sec, fused_ebc_time = 0.006385008000506787 sec, speedup = 3.356381698816431
+EBC num_tables = 10, num_embeddings = 8192, embedding_dim = 32:
+ebc_time = 0.047683834500276134 sec, fused_ebc_time = 0.00798724900050729 sec, speedup = 5.969994737518213

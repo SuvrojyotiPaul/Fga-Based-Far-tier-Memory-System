@@ -1,0 +1,21 @@
+Json file /home/paul/Memory project/phase2_memcached_direct/results/locality_memcached_zipf_sweep_20260307/zipf_0.8/raw/random_k20000_r2/farmem/load.json created...
+Writing results to stdout
+[RUN #1] Preparing benchmark client...
+[RUN #1] Launching threads now...
+[RUN #1 71%,   1 secs]  1 threads  1 conns:       14160 ops,   14159 (avg:   14159) ops/sec, 14.33MB/sec (avg: 14.33MB/sec),  0.06 (avg:  0.06) msec latency[RUN #1 80%,   2 secs]  1 threads  1 conns:       15930 ops,    1769 (avg:    7964) ops/sec, 1.79MB/sec (avg: 8.06MB/sec),  0.58 (avg:  0.12) msec latency[RUN #1 87%,   3 secs]  1 threads  1 conns:       17402 ops,    1471 (avg:    5800) ops/sec, 1.49MB/sec (avg: 5.87MB/sec),  0.72 (avg:  0.17) msec latency[RUN #1 93%,   4 secs]  1 threads  1 conns:       18585 ops,    1182 (avg:    4645) ops/sec, 1.20MB/sec (avg: 4.70MB/sec),  0.54 (avg:  0.19) msec latency[RUN #1 100%,   4 secs]  0 threads  1 conns:       20000 ops,    1182 (avg:    4085) ops/sec, 1.20MB/sec (avg: 4.14MB/sec),  0.54 (avg:  0.24) msec latency
+
+Saving JSON output file: /home/paul/Memory project/phase2_memcached_direct/results/locality_memcached_zipf_sweep_20260307/zipf_0.8/raw/random_k20000_r2/farmem/load.json
+Json file closed.
+1         Threads
+1         Connections per thread
+20000     Requests per client
+
+
+ALL STATS
+============================================================================================================================
+Type         Ops/sec     Hits/sec   Misses/sec    Avg. Latency     p50 Latency     p99 Latency   p99.9 Latency       KB/sec 
+----------------------------------------------------------------------------------------------------------------------------
+Sets         4085.93          ---          ---         0.24218         0.03900         2.20700         9.02300      4235.34 
+Gets            0.00         0.00         0.00             ---             ---             ---             ---         0.00 
+Waits           0.00          ---          ---             ---             ---             ---             ---          --- 
+Totals       4085.93         0.00         0.00         0.24218         0.03900         2.20700         9.02300      4235.34 

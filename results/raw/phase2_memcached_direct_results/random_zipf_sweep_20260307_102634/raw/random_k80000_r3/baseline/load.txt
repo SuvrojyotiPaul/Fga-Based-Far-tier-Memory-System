@@ -1,0 +1,21 @@
+Json file /home/paul/Memory project/phase2_memcached_direct/results/random_zipf_sweep_20260307_102634/raw/random_k80000_r3/baseline/load.json created...
+Writing results to stdout
+[RUN #1] Preparing benchmark client...
+[RUN #1] Launching threads now...
+[RUN #1 30%,   1 secs]  1 threads  1 conns:       23631 ops,   23630 (avg:   23630) ops/sec, 23.92MB/sec (avg: 23.92MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 59%,   2 secs]  1 threads  1 conns:       47183 ops,   23549 (avg:   23590) ops/sec, 23.85MB/sec (avg: 23.89MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 88%,   3 secs]  1 threads  1 conns:       70421 ops,   23235 (avg:   23471) ops/sec, 23.53MB/sec (avg: 23.77MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 100%,   3 secs]  0 threads  1 conns:       80000 ops,   23235 (avg:   23452) ops/sec, 23.53MB/sec (avg: 23.75MB/sec),  0.04 (avg:  0.04) msec latency
+
+Saving JSON output file: /home/paul/Memory project/phase2_memcached_direct/results/random_zipf_sweep_20260307_102634/raw/random_k80000_r3/baseline/load.json
+Json file closed.
+1         Threads
+1         Connections per thread
+80000     Requests per client
+
+
+ALL STATS
+============================================================================================================================
+Type         Ops/sec     Hits/sec   Misses/sec    Avg. Latency     p50 Latency     p99 Latency   p99.9 Latency       KB/sec 
+----------------------------------------------------------------------------------------------------------------------------
+Sets        23452.14          ---          ---         0.04017         0.03900         0.06300         0.49500     24319.25 
+Gets            0.00         0.00         0.00             ---             ---             ---             ---         0.00 
+Waits           0.00          ---          ---             ---             ---             ---             ---          --- 
+Totals      23452.14         0.00         0.00         0.04017         0.03900         0.06300         0.49500     24319.25 

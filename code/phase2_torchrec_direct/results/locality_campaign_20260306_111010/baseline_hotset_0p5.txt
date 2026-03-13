@@ -1,0 +1,27 @@
+bench_config mode=ebc_comparison_scaling device=cpu epochs=3 batch_size=64 num_batches=10 dense_features=1024 hotset_fraction=0.5
+Running EBC vs. FusedEBC scaling experiment
+W0306 11:13:43.006000 10206 torch/fx/_symbolic_trace.py:53] is_fx_tracing will return true for both fx.symbolic_trace and torch.export. Please use is_fx_tracing_symbolic_tracing() for specifically fx.symbolic_trace or torch.compiler.is_compiling() for specifically torch.export/compile.
+EBC num_tables = 10, num_embeddings = 1024, embedding_dim = 32:
+ebc_time = 0.027454660666383763 sec, fused_ebc_time = 0.009103190666185887 sec, speedup = 3.01593822134969
+EBC num_tables = 10, num_embeddings = 1024, embedding_dim = 64:
+ebc_time = 0.029654986666476663 sec, fused_ebc_time = 0.01001094633344716 sec, speedup = 2.9622560823643225
+EBC num_tables = 10, num_embeddings = 8192, embedding_dim = 32:
+ebc_time = 0.0610499840004195 sec, fused_ebc_time = 0.011842451999958334 sec, speedup = 5.155181038574976
+EBC num_tables = 10, num_embeddings = 8192, embedding_dim = 64:
+ebc_time = 0.09413212066647247 sec, fused_ebc_time = 0.016301400333759375 sec, speedup = 5.774480642103465
+EBC num_tables = 10, num_embeddings = 32768, embedding_dim = 32:
+ebc_time = 0.1652744373332098 sec, fused_ebc_time = 0.017320811999525176 sec, speedup = 9.541956655250374
+EBC num_tables = 10, num_embeddings = 32768, embedding_dim = 64:
+ebc_time = 0.3247971630007669 sec, fused_ebc_time = 0.03075844233353564 sec, speedup = 10.559610252000427
+EBC num_tables = 100, num_embeddings = 1024, embedding_dim = 32:
+ebc_time = 0.27936939099951513 sec, fused_ebc_time = 0.06606103899988132 sec, speedup = 4.228958478839805
+EBC num_tables = 100, num_embeddings = 1024, embedding_dim = 64:
+ebc_time = 0.3140246690005976 sec, fused_ebc_time = 0.08765244733391835 sec, speedup = 3.582611536267754
+EBC num_tables = 100, num_embeddings = 8192, embedding_dim = 32:
+ebc_time = 0.5580327543333018 sec, fused_ebc_time = 0.15354787500048891 sec, speedup = 3.634259050029347
+EBC num_tables = 100, num_embeddings = 8192, embedding_dim = 64:
+ebc_time = 0.8239007193333237 sec, fused_ebc_time = 0.21198132433346473 sec, speedup = 3.8866665350069116
+EBC num_tables = 100, num_embeddings = 32768, embedding_dim = 32:
+ebc_time = 1.313602738667517 sec, fused_ebc_time = 0.21331008633205784 sec, speedup = 6.158183896764468
+EBC num_tables = 100, num_embeddings = 32768, embedding_dim = 64:
+ebc_time = 2.4923849500003903 sec, fused_ebc_time = 0.26628030866656144 sec, speedup = 9.360004735165667

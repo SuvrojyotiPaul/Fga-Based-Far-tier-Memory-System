@@ -1,0 +1,2 @@
+[farmem_direct] FPGA-backed pager allocator enabled
+[farmem_direct_stats] faults_total=35768 faults_get=9282 faults_zero=11777 faults_wp=14709 evictions=16996 puts=11993 bytes_get=38019072 bytes_put=49123328 prefetched_pages=0 resident_cap_pages=4096 reserve_pages=32 high_watermark=4064 prefetch_pages=0 arena_pages=131072 handler_failed=0 use_fpga_io=1 writeprotect_enabled=1

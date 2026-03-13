@@ -1,0 +1,21 @@
+Json file /home/paul/Memory project/phase2_memcached_direct/results/debug_fix_20260307/case_random20k_fpga_v2/baseline/run.json created...
+Writing results to stdout
+[RUN #1] Preparing benchmark client...
+[RUN #1] Launching threads now...
+[RUN #1 10%,   1 secs]  1 threads  1 conns:       16803 ops,   16802 (avg:   16802) ops/sec, 17.23MB/sec (avg: 17.23MB/sec),  0.06 (avg:  0.06) msec latency[RUN #1 20%,   2 secs]  1 threads  1 conns:       33386 ops,   16581 (avg:   16691) ops/sec, 17.01MB/sec (avg: 17.12MB/sec),  0.06 (avg:  0.06) msec latency[RUN #1 30%,   3 secs]  1 threads  1 conns:       50024 ops,   16636 (avg:   16673) ops/sec, 17.06MB/sec (avg: 17.10MB/sec),  0.06 (avg:  0.06) msec latency[RUN #1 40%,   4 secs]  1 threads  1 conns:       67418 ops,   17392 (avg:   16853) ops/sec, 17.84MB/sec (avg: 17.29MB/sec),  0.06 (avg:  0.06) msec latency[RUN #1 50%,   5 secs]  1 threads  1 conns:       84233 ops,   16813 (avg:   16845) ops/sec, 17.24MB/sec (avg: 17.28MB/sec),  0.06 (avg:  0.06) msec latency[RUN #1 60%,   6 secs]  1 threads  1 conns:      101237 ops,   17002 (avg:   16871) ops/sec, 17.44MB/sec (avg: 17.30MB/sec),  0.06 (avg:  0.06) msec latency[RUN #1 70%,   7 secs]  1 threads  1 conns:      117754 ops,   16515 (avg:   16820) ops/sec, 16.94MB/sec (avg: 17.25MB/sec),  0.06 (avg:  0.06) msec latency[RUN #1 80%,   8 secs]  1 threads  1 conns:      134251 ops,   16495 (avg:   16779) ops/sec, 16.92MB/sec (avg: 17.21MB/sec),  0.06 (avg:  0.06) msec latency[RUN #1 90%,   9 secs]  1 threads  1 conns:      150645 ops,   16393 (avg:   16736) ops/sec, 16.81MB/sec (avg: 17.17MB/sec),  0.06 (avg:  0.06) msec latency[RUN #1 100%,  10 secs]  0 threads  1 conns:      167062 ops,   16393 (avg:   16706) ops/sec, 16.81MB/sec (avg: 17.13MB/sec),  0.06 (avg:  0.06) msec latency
+
+Saving JSON output file: /home/paul/Memory project/phase2_memcached_direct/results/debug_fix_20260307/case_random20k_fpga_v2/baseline/run.json
+Json file closed.
+1         Threads
+1         Connections per thread
+10        Seconds
+
+
+ALL STATS
+============================================================================================================================
+Type         Ops/sec     Hits/sec   Misses/sec    Avg. Latency     p50 Latency     p99 Latency   p99.9 Latency       KB/sec 
+----------------------------------------------------------------------------------------------------------------------------
+Sets         1518.79          ---          ---         0.04619         0.04700         0.07100         0.09500      1574.31 
+Gets        15187.32     15187.32         0.00         0.05933         0.06300         0.07900         0.11100     15971.75 
+Waits           0.00          ---          ---             ---             ---             ---             ---          --- 
+Totals      16706.11     15187.32         0.00         0.05813         0.06300         0.07900         0.11100     17546.06 

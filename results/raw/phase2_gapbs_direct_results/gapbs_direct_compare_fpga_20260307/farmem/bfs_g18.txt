@@ -1,0 +1,1 @@
+[farmem_direct] FPGA-backed pager allocator enabled

@@ -1,0 +1,2 @@
+moved_weights=10
+{"bytes_total_weights": 83886080, "embedding_dim": 64, "fused_time_avg_s": 0.019681680500070797, "fused_time_std_s": 0.0009721604983496945, "mode": "farmem", "num_embeddings": 32768, "num_tables": 10, "pages_resident": 8162, "pages_total_mincore_ranges": 20490, "pages_total_weights_raw": 20480, "resident_fraction": 0.39834065397755003, "resident_mib": 31.8828125, "total_mapped_mib": 80.0390625}

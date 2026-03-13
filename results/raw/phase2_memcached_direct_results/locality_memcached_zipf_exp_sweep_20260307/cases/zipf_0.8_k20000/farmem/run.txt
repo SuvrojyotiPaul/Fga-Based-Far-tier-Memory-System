@@ -1,0 +1,21 @@
+Json file /home/paul/Memory project/phase2_memcached_direct/results/locality_memcached_zipf_exp_sweep_20260307/cases/zipf_0.8_k20000/farmem/run.json created...
+Writing results to stdout
+[RUN #1] Preparing benchmark client...
+[RUN #1] Launching threads now...
+[RUN #1 10%,   1 secs]  1 threads  1 conns:         600 ops,     599 (avg:     599) ops/sec, 628.92KB/sec (avg: 628.92KB/sec),  1.66 (avg:  1.66) msec latency[RUN #1 20%,   2 secs]  1 threads  1 conns:        1392 ops,     791 (avg:     695) ops/sec, 829.94KB/sec (avg: 729.43KB/sec),  1.26 (avg:  1.43) msec latency[RUN #1 30%,   3 secs]  1 threads  1 conns:        2252 ops,     859 (avg:     750) ops/sec, 901.37KB/sec (avg: 786.75KB/sec),  1.15 (avg:  1.33) msec latency[RUN #1 40%,   4 secs]  1 threads  1 conns:        3233 ops,     980 (avg:     808) ops/sec, 1.00MB/sec (avg: 847.13KB/sec),  1.02 (avg:  1.23) msec latency[RUN #1 50%,   5 secs]  1 threads  1 conns:        4426 ops,    1192 (avg:     885) ops/sec, 1.22MB/sec (avg: 927.74KB/sec),  0.83 (avg:  1.12) msec latency[RUN #1 60%,   6 secs]  1 threads  1 conns:        5686 ops,    1259 (avg:     947) ops/sec, 1.29MB/sec (avg: 993.18KB/sec),  0.79 (avg:  1.05) msec latency[RUN #1 70%,   7 secs]  1 threads  1 conns:        6966 ops,    1279 (avg:     995) ops/sec, 1.31MB/sec (avg: 1.02MB/sec),  0.78 (avg:  1.00) msec latency[RUN #1 80%,   8 secs]  1 threads  1 conns:        8249 ops,    1282 (avg:    1031) ops/sec, 1.31MB/sec (avg: 1.06MB/sec),  0.78 (avg:  0.97) msec latency[RUN #1 90%,   9 secs]  1 threads  1 conns:        9775 ops,    1525 (avg:    1085) ops/sec, 1.56MB/sec (avg: 1.11MB/sec),  0.65 (avg:  0.92) msec latency[RUN #1 100%,  10 secs]  1 threads  1 conns:       11266 ops,    1490 (avg:    1126) ops/sec, 1.53MB/sec (avg: 1.15MB/sec),  0.67 (avg:  0.88) msec latency[RUN #1 100%,  10 secs]  0 threads  1 conns:       11266 ops,    1490 (avg:    1126) ops/sec, 1.53MB/sec (avg: 1.15MB/sec),  0.67 (avg:  0.88) msec latency
+
+Saving JSON output file: /home/paul/Memory project/phase2_memcached_direct/results/locality_memcached_zipf_exp_sweep_20260307/cases/zipf_0.8_k20000/farmem/run.json
+Json file closed.
+1         Threads
+1         Connections per thread
+10        Seconds
+
+
+ALL STATS
+============================================================================================================================
+Type         Ops/sec     Hits/sec   Misses/sec    Avg. Latency     p50 Latency     p99 Latency   p99.9 Latency       KB/sec 
+----------------------------------------------------------------------------------------------------------------------------
+Sets          102.49          ---          ---         1.33111         0.08700         9.08700        15.10300       106.12 
+Gets         1023.99      1023.99         0.00         0.83912         0.07100         6.14300         9.02300      1074.61 
+Waits           0.00          ---          ---             ---             ---             ---             ---          --- 
+Totals       1126.47      1023.99         0.00         0.88388         0.07100         6.23900         9.27900      1180.73 

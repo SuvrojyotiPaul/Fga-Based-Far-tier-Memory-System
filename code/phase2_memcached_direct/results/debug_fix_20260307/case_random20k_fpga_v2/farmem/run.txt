@@ -1,0 +1,21 @@
+Json file /home/paul/Memory project/phase2_memcached_direct/results/debug_fix_20260307/case_random20k_fpga_v2/farmem/run.json created...
+Writing results to stdout
+[RUN #1] Preparing benchmark client...
+[RUN #1] Launching threads now...
+[RUN #1 10%,   1 secs]  1 threads  1 conns:         742 ops,     741 (avg:     741) ops/sec, 779.24KB/sec (avg: 779.24KB/sec),  1.34 (avg:  1.34) msec latency[RUN #1 20%,   2 secs]  1 threads  1 conns:        1483 ops,     740 (avg:     741) ops/sec, 778.15KB/sec (avg: 778.70KB/sec),  1.35 (avg:  1.34) msec latency[RUN #1 30%,   3 secs]  1 threads  1 conns:        2201 ops,     717 (avg:     733) ops/sec, 754.07KB/sec (avg: 770.49KB/sec),  1.38 (avg:  1.36) msec latency[RUN #1 40%,   4 secs]  1 threads  1 conns:        2916 ops,     714 (avg:     728) ops/sec, 750.85KB/sec (avg: 765.58KB/sec),  1.39 (avg:  1.37) msec latency[RUN #1 50%,   5 secs]  1 threads  1 conns:        3587 ops,     670 (avg:     717) ops/sec, 704.65KB/sec (avg: 753.39KB/sec),  1.49 (avg:  1.39) msec latency[RUN #1 60%,   6 secs]  1 threads  1 conns:        4202 ops,     614 (avg:     700) ops/sec, 645.80KB/sec (avg: 735.46KB/sec),  1.62 (avg:  1.42) msec latency[RUN #1 70%,   7 secs]  1 threads  1 conns:        4889 ops,     686 (avg:     698) ops/sec, 721.43KB/sec (avg: 733.46KB/sec),  1.45 (avg:  1.43) msec latency[RUN #1 80%,   8 secs]  1 threads  1 conns:        5544 ops,     654 (avg:     692) ops/sec, 687.83KB/sec (avg: 727.75KB/sec),  1.52 (avg:  1.44) msec latency[RUN #1 90%,   9 secs]  1 threads  1 conns:        6254 ops,     709 (avg:     694) ops/sec, 745.64KB/sec (avg: 729.74KB/sec),  1.40 (avg:  1.43) msec latency[RUN #1 100%,  10 secs]  1 threads  1 conns:        6828 ops,     573 (avg:     682) ops/sec, 602.85KB/sec (avg: 717.05KB/sec),  1.73 (avg:  1.46) msec latency[RUN #1 100%,  10 secs]  0 threads  1 conns:        6829 ops,     573 (avg:     682) ops/sec, 602.85KB/sec (avg: 717.05KB/sec),  1.73 (avg:  1.46) msec latency
+
+Saving JSON output file: /home/paul/Memory project/phase2_memcached_direct/results/debug_fix_20260307/case_random20k_fpga_v2/farmem/run.json
+Json file closed.
+1         Threads
+1         Connections per thread
+10        Seconds
+
+
+ALL STATS
+============================================================================================================================
+Type         Ops/sec     Hits/sec   Misses/sec    Avg. Latency     p50 Latency     p99 Latency   p99.9 Latency       KB/sec 
+----------------------------------------------------------------------------------------------------------------------------
+Sets           62.08          ---          ---         2.06780         0.14300        12.03100        16.76700        64.35 
+Gets          620.63       620.63         0.00         1.39852         0.15100         6.23900         9.21500       652.70 
+Waits           0.00          ---          ---             ---             ---             ---             ---          --- 
+Totals        682.71       620.63         0.00         1.45938         0.15100         7.42300        12.03100       717.05 

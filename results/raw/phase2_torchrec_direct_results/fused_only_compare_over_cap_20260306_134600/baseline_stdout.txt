@@ -1,0 +1,5 @@
+mode=baseline
+workload_bytes=83886080
+workload_mib=80.00
+fused_time_avg_s=0.01944638200029658
+fused_time_std_s=0.0004880179999418033

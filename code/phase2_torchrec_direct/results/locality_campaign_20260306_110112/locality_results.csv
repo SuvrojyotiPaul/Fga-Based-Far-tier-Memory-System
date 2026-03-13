@@ -1,0 +1,6 @@
+hotset_fraction,matched_cases,baseline_cases,farmem_cases,baseline_fused_time_s,farmem_fused_time_s,fused_delta_pct,baseline_ebc_time_s,farmem_ebc_time_s,ebc_delta_pct,moved_weight_events,farmem_faults_total,farmem_faults_get,farmem_faults_zero,farmem_evictions,farmem_puts
+1.0,12,12,12,0.119150568,0.118121520,-0.864,0.574240487,0.573502209,-0.129,24,0,0,0,0,0
+0.5,12,12,12,0.103516948,0.100636338,-2.783,0.592842913,0.577522502,-2.584,24,0,0,0,0,0
+0.25,12,12,12,0.090922533,0.088333579,-2.847,0.593257740,0.570552944,-3.827,24,0,0,0,0,0
+0.1,12,12,12,0.068022775,0.066950535,-1.576,0.568355766,0.565767250,-0.455,24,0,0,0,0,0
+0.05,12,12,12,0.054348507,0.052471252,-3.454,0.573154059,0.551113422,-3.845,24,0,0,0,0,0

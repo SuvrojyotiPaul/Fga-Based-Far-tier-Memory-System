@@ -1,0 +1,9 @@
+TorchRec direct baseline vs farmem (3-run robust batch)
+run_1: matched=53, fused_avg_delta_pct=-2.563, ebc_avg_delta_pct=-1.989, fused_better_cases=32/53, ebc_better_cases=37/53
+run_2: matched=53, fused_avg_delta_pct=-0.848, ebc_avg_delta_pct=-1.108, fused_better_cases=35/53, ebc_better_cases=33/53
+run_3: matched=53, fused_avg_delta_pct=-1.001, ebc_avg_delta_pct=-0.145, fused_better_cases=30/53, ebc_better_cases=29/53
+
+mean_fused_avg_delta_pct=-1.471
+mean_ebc_avg_delta_pct=-1.081
+std_fused_avg_delta_pct=0.775
+std_ebc_avg_delta_pct=0.753

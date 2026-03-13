@@ -1,0 +1,3 @@
+bench_config mode=ebc_comparison_scaling device=cpu epochs=2 batch_size=64 num_batches=16 dense_features=1024 hotset_fraction=0.5
+Running EBC vs. FusedEBC scaling experiment
+[farmem_direct] FPGA-backed pager allocator enabled

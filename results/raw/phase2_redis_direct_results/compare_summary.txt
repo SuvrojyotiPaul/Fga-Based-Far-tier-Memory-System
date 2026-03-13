@@ -1,0 +1,8 @@
+baseline_summary=./phase2_redis_direct/results/baseline_summary.txt
+farmem_summary=./phase2_redis_direct/results/farmem_summary.txt
+baseline_set_rps=18785.22
+farmem_set_rps=15098.14
+set_delta_pct=-19.63
+baseline_get_rps=19181.59
+farmem_get_rps=14336.92
+get_delta_pct=-25.26

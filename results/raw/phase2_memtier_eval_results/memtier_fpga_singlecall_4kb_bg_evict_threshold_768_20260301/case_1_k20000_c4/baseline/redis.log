@@ -1,0 +1,5 @@
+30975:C 01 Mar 2026 09:26:31.830 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+30975:C 01 Mar 2026 09:26:31.830 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=30975, just started
+30975:C 01 Mar 2026 09:26:31.830 # Configuration loaded
+30975:M 01 Mar 2026 09:26:31.830 # Warning: Could not create server TCP listening socket *:6702: unable to bind socket, errno: 1
+30975:M 01 Mar 2026 09:26:31.830 # Failed listening on port 6702 (TCP), aborting.

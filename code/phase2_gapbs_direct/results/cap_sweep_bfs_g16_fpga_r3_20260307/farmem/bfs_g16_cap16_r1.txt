@@ -1,0 +1,8 @@
+[farmem_direct] FPGA-backed pager allocator enabled
+Generate Time:       0.25280
+Build Time:          12.42383
+Graph has 65536 nodes and 909646 undirected edges for degree: 13
+[farmem_direct_stats] faults_total=19088 faults_get=4409 faults_zero=6321 faults_wp=8327 evictions=6667 puts=4681 bytes_get=18059264 bytes_put=19173376 prefetched_pages=0 resident_cap_pages=4096 reserve_pages=32 high_watermark=4064 prefetch_pages=0 arena_pages=131072 handler_failed=0 use_fpga_io=1 writeprotect_enabled=1
+Trial Time:          0.04598
+Trial Time:          0.00825
+Average Time:        0.02711

@@ -1,0 +1,20 @@
+Generate Time:       0.03646
+Build Time:          0.00457
+Graph has 32768 nodes and 441438 undirected edges for degree: 13
+Trial Time:          0.00381
+Trial Time:          0.00375
+Trial Time:          0.00375
+Trial Time:          0.00375
+Trial Time:          0.00375
+Trial Time:          0.00371
+Trial Time:          0.00376
+Trial Time:          0.00381
+Trial Time:          0.00374
+Trial Time:          0.00375
+Trial Time:          0.00372
+Trial Time:          0.00373
+Trial Time:          0.00376
+Trial Time:          0.00373
+Trial Time:          0.00375
+Trial Time:          0.00376
+Average Time:        0.00375

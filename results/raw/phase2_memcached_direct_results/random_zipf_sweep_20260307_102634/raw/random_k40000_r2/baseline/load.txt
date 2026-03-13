@@ -1,0 +1,21 @@
+Json file /home/paul/Memory project/phase2_memcached_direct/results/random_zipf_sweep_20260307_102634/raw/random_k40000_r2/baseline/load.json created...
+Writing results to stdout
+[RUN #1] Preparing benchmark client...
+[RUN #1] Launching threads now...
+[RUN #1 58%,   0 secs]  1 threads  1 conns:       23017 ops,   23017 (avg:   23017) ops/sec, 23.30MB/sec (avg: 23.30MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 100%,   1 secs]  0 threads  1 conns:       40000 ops,   23017 (avg:   23127) ops/sec, 23.30MB/sec (avg: 23.42MB/sec),  0.04 (avg:  0.04) msec latency
+
+Saving JSON output file: /home/paul/Memory project/phase2_memcached_direct/results/random_zipf_sweep_20260307_102634/raw/random_k40000_r2/baseline/load.json
+Json file closed.
+1         Threads
+1         Connections per thread
+40000     Requests per client
+
+
+ALL STATS
+============================================================================================================================
+Type         Ops/sec     Hits/sec   Misses/sec    Avg. Latency     p50 Latency     p99 Latency   p99.9 Latency       KB/sec 
+----------------------------------------------------------------------------------------------------------------------------
+Sets        23127.28          ---          ---         0.04208         0.04700         0.06300         0.51100     23979.25 
+Gets            0.00         0.00         0.00             ---             ---             ---             ---         0.00 
+Waits           0.00          ---          ---             ---             ---             ---             ---          --- 
+Totals      23127.28         0.00         0.00         0.04208         0.04700         0.06300         0.51100     23979.25 

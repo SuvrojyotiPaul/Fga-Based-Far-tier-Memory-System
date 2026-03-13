@@ -1,0 +1,21 @@
+Json file /home/paul/Memory project/phase2_memcached_direct/results/debug_fix_20260307/case_random20k_fpga_v2/farmem/load.json created...
+Writing results to stdout
+[RUN #1] Preparing benchmark client...
+[RUN #1] Launching threads now...
+[RUN #1 71%,   1 secs]  1 threads  1 conns:       14160 ops,   14159 (avg:   14159) ops/sec, 14.33MB/sec (avg: 14.33MB/sec),  0.07 (avg:  0.07) msec latency[RUN #1 78%,   2 secs]  1 threads  1 conns:       15690 ops,    1529 (avg:    7844) ops/sec, 1.55MB/sec (avg: 7.94MB/sec),  0.66 (avg:  0.13) msec latency[RUN #1 85%,   3 secs]  1 threads  1 conns:       16906 ops,    1215 (avg:    5634) ops/sec, 1.23MB/sec (avg: 5.70MB/sec),  0.82 (avg:  0.18) msec latency[RUN #1 93%,   4 secs]  1 threads  1 conns:       18585 ops,    1678 (avg:    4645) ops/sec, 1.70MB/sec (avg: 4.70MB/sec),  0.44 (avg:  0.20) msec latency[RUN #1 100%,   4 secs]  0 threads  1 conns:       20000 ops,    1678 (avg:    4002) ops/sec, 1.70MB/sec (avg: 4.05MB/sec),  0.44 (avg:  0.25) msec latency
+
+Saving JSON output file: /home/paul/Memory project/phase2_memcached_direct/results/debug_fix_20260307/case_random20k_fpga_v2/farmem/load.json
+Json file closed.
+1         Threads
+1         Connections per thread
+20000     Requests per client
+
+
+ALL STATS
+============================================================================================================================
+Type         Ops/sec     Hits/sec   Misses/sec    Avg. Latency     p50 Latency     p99 Latency   p99.9 Latency       KB/sec 
+----------------------------------------------------------------------------------------------------------------------------
+Sets         4002.01          ---          ---         0.24880         0.04700         2.06300         9.02300      4148.35 
+Gets            0.00         0.00         0.00             ---             ---             ---             ---         0.00 
+Waits           0.00          ---          ---             ---             ---             ---             ---          --- 
+Totals       4002.01         0.00         0.00         0.24880         0.04700         2.06300         9.02300      4148.35 

@@ -1,0 +1,8 @@
+baseline_summary=phase2_redis_direct/results/sweep_20260227/case_4_k80000_c8/baseline_summary.txt
+farmem_summary=phase2_redis_direct/results/sweep_20260227/case_4_k80000_c8/farmem_summary.txt
+baseline_set_rps=18748.54
+farmem_set_rps=14732.97
+set_delta_pct=-21.42
+baseline_get_rps=19272.46
+farmem_get_rps=14550.75
+get_delta_pct=-24.50

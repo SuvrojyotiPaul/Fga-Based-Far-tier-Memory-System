@@ -1,0 +1,2 @@
+Running EBC vs. FusedEBC on DLRM EMB
+[farmem_direct] FPGA-backed pager allocator enabled

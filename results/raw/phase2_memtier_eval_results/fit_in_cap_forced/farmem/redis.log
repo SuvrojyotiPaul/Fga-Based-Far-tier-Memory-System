@@ -1,0 +1,9 @@
+[farmem_direct] FrontPanel open failed; disabling farmem allocator
+[farmem_direct_stats] faults_total=0 faults_get=0 faults_zero=0 evictions=0 puts=0 bytes_get=0 bytes_put=0 resident_cap_pages=16384 arena_pages=131072 handler_failed=0 use_fpga_io=1
+6350:C 28 Feb 2026 09:12:21.951 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+6350:C 28 Feb 2026 09:12:21.951 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=6350, just started
+6350:C 28 Feb 2026 09:12:21.951 # Configuration loaded
+6350:M 28 Feb 2026 09:12:21.952 # Server initialized
+6350:M 28 Feb 2026 09:12:21.952 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+6350:M 28 Feb 2026 09:12:33.256 # User requested shutdown...
+6350:M 28 Feb 2026 09:12:33.256 # Redis is now ready to exit, bye bye...

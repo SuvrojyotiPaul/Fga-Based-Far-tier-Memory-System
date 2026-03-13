@@ -1,0 +1,5 @@
+matched_cases=3
+fused_avg_delta_pct=2.170
+ebc_avg_delta_pct=1493.596
+fused_better_cases=1/3
+ebc_better_cases=0/3

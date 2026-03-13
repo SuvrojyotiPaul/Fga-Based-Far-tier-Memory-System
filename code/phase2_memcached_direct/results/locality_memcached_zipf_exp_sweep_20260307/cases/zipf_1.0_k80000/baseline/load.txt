@@ -1,0 +1,21 @@
+Json file /home/paul/Memory project/phase2_memcached_direct/results/locality_memcached_zipf_exp_sweep_20260307/cases/zipf_1.0_k80000/baseline/load.json created...
+Writing results to stdout
+[RUN #1] Preparing benchmark client...
+[RUN #1] Launching threads now...
+[RUN #1 29%,   1 secs]  1 threads  1 conns:       23483 ops,   23482 (avg:   23482) ops/sec, 23.77MB/sec (avg: 23.77MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 58%,   2 secs]  1 threads  1 conns:       46583 ops,   23097 (avg:   23290) ops/sec, 23.39MB/sec (avg: 23.58MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 87%,   3 secs]  1 threads  1 conns:       69597 ops,   23011 (avg:   23197) ops/sec, 23.31MB/sec (avg: 23.49MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 100%,   3 secs]  0 threads  1 conns:       80000 ops,   23011 (avg:   23167) ops/sec, 23.31MB/sec (avg: 23.46MB/sec),  0.04 (avg:  0.04) msec latency
+
+Saving JSON output file: /home/paul/Memory project/phase2_memcached_direct/results/locality_memcached_zipf_exp_sweep_20260307/cases/zipf_1.0_k80000/baseline/load.json
+Json file closed.
+1         Threads
+1         Connections per thread
+80000     Requests per client
+
+
+ALL STATS
+============================================================================================================================
+Type         Ops/sec     Hits/sec   Misses/sec    Avg. Latency     p50 Latency     p99 Latency   p99.9 Latency       KB/sec 
+----------------------------------------------------------------------------------------------------------------------------
+Sets        23167.98          ---          ---         0.04275         0.04700         0.06300         0.47900     24024.59 
+Gets            0.00         0.00         0.00             ---             ---             ---             ---         0.00 
+Waits           0.00          ---          ---             ---             ---             ---             ---          --- 
+Totals      23167.98         0.00         0.00         0.04275         0.04700         0.06300         0.47900     24024.59 

@@ -1,0 +1,6 @@
+workload_bytes=83886080
+workload_mib=80.00
+farmem_cap_mib=16.00
+moved_weights=10
+fused_time_avg_s=0.024462318000587402
+fused_time_std_s=0.004868535999776213

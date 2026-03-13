@@ -1,0 +1,36 @@
+bench_config mode=ebc_comparison_scaling device=cpu epochs=2 batch_size=64 num_batches=64 dense_features=1024 hotset_fraction=1.0
+Running EBC vs. FusedEBC scaling experiment
+[farmem_direct] FPGA-backed pager allocator enabled
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+W0307 03:30:10.911000 16260 torch/fx/_symbolic_trace.py:53] is_fx_tracing will return true for both fx.symbolic_trace and torch.export. Please use is_fx_tracing_symbolic_tracing() for specifically fx.symbolic_trace or torch.compiler.is_compiling() for specifically torch.export/compile.
+Traceback (most recent call last):
+  File "/home/paul/Memory project/torchrec/benchmarks/ebc_benchmarks.py", line 410, in <module>
+    invoke_main()  # pragma: no cover
+    ^^^^^^^^^^^^^
+  File "/home/paul/Memory project/torchrec/benchmarks/ebc_benchmarks.py", line 406, in invoke_main
+    main(sys.argv[1:])
+  File "/home/paul/Memory project/torchrec/benchmarks/ebc_benchmarks.py", line 210, in main
+    ebc_time, _, fused_ebc_time, _, speedup = get_ebc_comparison(
+                                              ^^^^^^^^^^^^^^^^^^^
+  File "/home/paul/Memory project/torchrec/benchmarks/ebc_benchmarks.py", line 314, in get_ebc_comparison
+    ebc_time_avg, ebc_time_std = ebc_benchmarks_utils.train(
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/paul/Memory project/torchrec/benchmarks/ebc_benchmarks_utils.py", line 131, in train
+    training_time.append(train_one_epoch(model, optimizer, dataset, device))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/paul/Memory project/torchrec/benchmarks/ebc_benchmarks_utils.py", line 91, in train_one_epoch
+    optimizer.step()
+  File "/home/paul/Memory project/.venvs/torchrec/lib/python3.12/site-packages/torch/optim/optimizer.py", line 526, in wrapper
+    out = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/paul/Memory project/.venvs/torchrec/lib/python3.12/site-packages/torch/optim/optimizer.py", line 81, in _use_grad
+    ret = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/paul/Memory project/.venvs/torchrec/lib/python3.12/site-packages/torch/optim/sgd.py", line 127, in step
+    sgd(
+  File "/home/paul/Memory project/.venvs/torchrec/lib/python3.12/site-packages/torch/optim/sgd.py", line 306, in sgd
+    func(
+  File "/home/paul/Memory project/.venvs/torchrec/lib/python3.12/site-packages/torch/optim/sgd.py", line 380, in _single_tensor_sgd
+    param.add_(grad, alpha=-lr)
+KeyboardInterrupt

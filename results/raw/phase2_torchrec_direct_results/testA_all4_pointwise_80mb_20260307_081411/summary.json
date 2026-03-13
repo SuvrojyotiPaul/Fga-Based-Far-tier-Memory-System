@@ -1,0 +1,18 @@
+{
+  "workload_mib": 80.0,
+  "num_embeddings": 32768,
+  "batch_size": 128,
+  "num_batches": 64,
+  "epochs": 3,
+  "generated_batches": -1,
+  "hotset_fraction": 1.0,
+  "cap_mb": 16,
+  "baseline_time_s": 0.39409615166853956,
+  "farmem_time_s": 0.35576462366831646,
+  "delta_pct": -9.72644057495451,
+  "baseline_resident_mib": 80.0390625,
+  "farmem_resident_mib": 15.875,
+  "farmem_faults_get": 9,
+  "farmem_evictions": 9,
+  "farmem_puts": 9
+}

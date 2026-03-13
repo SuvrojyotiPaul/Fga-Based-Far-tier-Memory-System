@@ -1,0 +1,21 @@
+Json file /home/paul/Memory project/phase2_memcached_direct/results/memcached_direct_compare_20260307_095903/farmem/load.json created...
+Writing results to stdout
+[RUN #1] Preparing benchmark client...
+[RUN #1] Launching threads now...
+[RUN #1 47%,   1 secs]  1 threads  1 conns:       14160 ops,   14159 (avg:   14159) ops/sec, 14.33MB/sec (avg: 14.33MB/sec),  0.06 (avg:  0.06) msec latency[RUN #1 53%,   2 secs]  1 threads  1 conns:       15930 ops,    1769 (avg:    7964) ops/sec, 1.79MB/sec (avg: 8.06MB/sec),  0.57 (avg:  0.12) msec latency[RUN #1 58%,   3 secs]  1 threads  1 conns:       17427 ops,    1496 (avg:    5808) ops/sec, 1.52MB/sec (avg: 5.88MB/sec),  0.70 (avg:  0.17) msec latency[RUN #1 62%,   4 secs]  1 threads  1 conns:       18585 ops,    1157 (avg:    4645) ops/sec, 1.17MB/sec (avg: 4.70MB/sec),  0.55 (avg:  0.19) msec latency[RUN #1 68%,   5 secs]  1 threads  1 conns:       20355 ops,    1769 (avg:    4070) ops/sec, 1.79MB/sec (avg: 4.12MB/sec),  0.76 (avg:  0.24) msec latency[RUN #1 71%,   6 secs]  1 threads  1 conns:       21240 ops,     884 (avg:    3539) ops/sec, 917.73KB/sec (avg: 3.58MB/sec),  0.82 (avg:  0.27) msec latency[RUN #1 74%,   7 secs]  1 threads  1 conns:       22290 ops,    1049 (avg:    3183) ops/sec, 1.06MB/sec (avg: 3.22MB/sec),  1.21 (avg:  0.31) msec latency[RUN #1 78%,   8 secs]  1 threads  1 conns:       23505 ops,    1214 (avg:    2937) ops/sec, 1.23MB/sec (avg: 2.97MB/sec),  0.82 (avg:  0.34) msec latency[RUN #1 83%,   9 secs]  1 threads  1 conns:       24780 ops,    1274 (avg:    2753) ops/sec, 1.29MB/sec (avg: 2.79MB/sec),  0.78 (avg:  0.36) msec latency[RUN #1 86%,  10 secs]  1 threads  1 conns:       25665 ops,     884 (avg:    2566) ops/sec, 917.73KB/sec (avg: 2.60MB/sec),  0.99 (avg:  0.38) msec latency[RUN #1 88%,  11 secs]  1 threads  1 conns:       26550 ops,     884 (avg:    2413) ops/sec, 917.72KB/sec (avg: 2.44MB/sec),  0.95 (avg:  0.40) msec latency[RUN #1 92%,  12 secs]  1 threads  1 conns:       27535 ops,     984 (avg:    2294) ops/sec, 1021.42KB/sec (avg: 2.32MB/sec),  1.30 (avg:  0.43) msec latency[RUN #1 95%,  13 secs]  1 threads  1 conns:       28617 ops,    1081 (avg:    2201) ops/sec, 1.10MB/sec (avg: 2.23MB/sec),  0.92 (avg:  0.45) msec latency[RUN #1 99%,  14 secs]  1 threads  1 conns:       29727 ops,    1109 (avg:    2123) ops/sec, 1.12MB/sec (avg: 2.15MB/sec),  0.89 (avg:  0.47) msec latency[RUN #1 100%,  14 secs]  0 threads  1 conns:       30000 ops,    1109 (avg:    2116) ops/sec, 1.12MB/sec (avg: 2.14MB/sec),  0.89 (avg:  0.47) msec latency
+
+Saving JSON output file: /home/paul/Memory project/phase2_memcached_direct/results/memcached_direct_compare_20260307_095903/farmem/load.json
+Json file closed.
+1         Threads
+1         Connections per thread
+30000     Requests per client
+
+
+ALL STATS
+============================================================================================================================
+Type         Ops/sec     Hits/sec   Misses/sec    Avg. Latency     p50 Latency     p99 Latency   p99.9 Latency       KB/sec 
+----------------------------------------------------------------------------------------------------------------------------
+Sets         2116.37          ---          ---         0.47105         0.04700         3.02300         9.02300      2194.14 
+Gets            0.00         0.00         0.00             ---             ---             ---             ---         0.00 
+Waits           0.00          ---          ---             ---             ---             ---             ---          --- 
+Totals       2116.37         0.00         0.00         0.47105         0.04700         3.02300         9.02300      2194.14 

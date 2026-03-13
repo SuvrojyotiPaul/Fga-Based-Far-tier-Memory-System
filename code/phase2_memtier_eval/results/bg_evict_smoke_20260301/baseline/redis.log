@@ -1,0 +1,5 @@
+30015:C 01 Mar 2026 08:55:21.534 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+30015:C 01 Mar 2026 08:55:21.534 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=30015, just started
+30015:C 01 Mar 2026 08:55:21.534 # Configuration loaded
+30015:M 01 Mar 2026 08:55:21.534 # Warning: Could not create server TCP listening socket *:6781: unable to bind socket, errno: 1
+30015:M 01 Mar 2026 08:55:21.534 # Failed listening on port 6781 (TCP), aborting.

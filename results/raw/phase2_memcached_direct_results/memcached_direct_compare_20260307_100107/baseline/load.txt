@@ -1,0 +1,21 @@
+Json file /home/paul/Memory project/phase2_memcached_direct/results/memcached_direct_compare_20260307_100107/baseline/load.json created...
+Writing results to stdout
+[RUN #1] Preparing benchmark client...
+[RUN #1] Launching threads now...
+[RUN #1 47%,   1 secs]  1 threads  1 conns:       23594 ops,   23593 (avg:   23593) ops/sec, 23.89MB/sec (avg: 23.89MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 93%,   2 secs]  1 threads  1 conns:       46551 ops,   22954 (avg:   23274) ops/sec, 23.25MB/sec (avg: 23.57MB/sec),  0.04 (avg:  0.04) msec latency[RUN #1 100%,   2 secs]  0 threads  1 conns:       50000 ops,   22954 (avg:   23251) ops/sec, 23.25MB/sec (avg: 23.54MB/sec),  0.04 (avg:  0.04) msec latency
+
+Saving JSON output file: /home/paul/Memory project/phase2_memcached_direct/results/memcached_direct_compare_20260307_100107/baseline/load.json
+Json file closed.
+1         Threads
+1         Connections per thread
+50000     Requests per client
+
+
+ALL STATS
+============================================================================================================================
+Type         Ops/sec     Hits/sec   Misses/sec    Avg. Latency     p50 Latency     p99 Latency   p99.9 Latency       KB/sec 
+----------------------------------------------------------------------------------------------------------------------------
+Sets        23251.88          ---          ---         0.04183         0.04700         0.06300         0.48700     24109.70 
+Gets            0.00         0.00         0.00             ---             ---             ---             ---         0.00 
+Waits           0.00          ---          ---             ---             ---             ---             ---          --- 
+Totals      23251.88         0.00         0.00         0.04183         0.04700         0.06300         0.48700     24109.70 

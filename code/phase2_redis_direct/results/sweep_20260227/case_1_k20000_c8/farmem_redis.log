@@ -1,0 +1,8 @@
+[farmem_direct] pager allocator enabled
+49578:C 27 Feb 2026 15:25:02.129 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+49578:C 27 Feb 2026 15:25:02.129 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=49578, just started
+49578:C 27 Feb 2026 15:25:02.129 # Configuration loaded
+49578:M 27 Feb 2026 15:25:02.132 # Server initialized
+49578:M 27 Feb 2026 15:25:02.132 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+49578:M 27 Feb 2026 15:25:13.273 # User requested shutdown...
+49578:M 27 Feb 2026 15:25:13.273 # Redis is now ready to exit, bye bye...

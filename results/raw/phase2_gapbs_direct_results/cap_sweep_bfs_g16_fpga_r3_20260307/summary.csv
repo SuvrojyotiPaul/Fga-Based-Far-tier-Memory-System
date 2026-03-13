@@ -1,0 +1,4 @@
+kernel,scale,cap_mb,repeats,baseline_time_s_median,farmem_time_s_median,delta_pct_median,faults_get_median,evictions_median,puts_median,handler_failed_max
+bfs,16,16,3,0.001440,0.027110,+1782.639,4409,6667,4681,0
+bfs,16,32,3,0.001450,0.001490,+2.759,0,0,0,0
+bfs,16,64,3,0.001400,0.001660,+18.571,0,0,0,0

@@ -1,0 +1,5 @@
+10464:C 03 Mar 2026 07:36:43.017 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+10464:C 03 Mar 2026 07:36:43.017 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=10464, just started
+10464:C 03 Mar 2026 07:36:43.017 # Configuration loaded
+10464:M 03 Mar 2026 07:36:43.017 # Warning: Could not create server TCP listening socket *:6702: unable to bind socket, errno: 1
+10464:M 03 Mar 2026 07:36:43.017 # Failed listening on port 6702 (TCP), aborting.

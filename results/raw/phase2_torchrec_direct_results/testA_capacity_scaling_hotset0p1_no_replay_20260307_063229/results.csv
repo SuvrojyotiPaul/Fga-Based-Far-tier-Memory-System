@@ -1,0 +1,4 @@
+workload_mib,cap_mb,hotset_fraction,repeats,baseline_time_median_s,farmem_time_median_s,delta_pct,baseline_resident_mib_median,farmem_resident_mib_median,farmem_faults_total_median,farmem_faults_get_median,farmem_faults_zero_median,farmem_evictions_median,farmem_puts_median,farmem_bytes_put_median,baseline_samples_s,farmem_samples_s
+80.00,16,0.1,3,0.038159308,0.033619161,-11.898,80.039,15.875,18,9,0,9,9,36864,0.031892824;0.040928196;0.038159308,0.032896448;0.034226441;0.033619161
+160.00,16,0.1,3,0.041114092,0.041484524,0.901,160.039,15.871,20,10,0,10,10,40960,0.039590432;0.041114092;0.041738119,0.048113016;0.041484524;0.041440026
+320.00,16,0.1,3,0.046340379,0.056478883,21.878,320.039,15.871,20,10,0,10,10,40960,0.049710626;0.045955354;0.046340379,0.056773433;0.046799799;0.056478883

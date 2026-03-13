@@ -1,0 +1,14 @@
+baseline_summary=./phase2_memtier_eval/results/fpga_sanity/baseline/summary.txt
+farmem_summary=./phase2_memtier_eval/results/fpga_sanity/farmem/summary.txt
+load_totals_ops_baseline=42922.33
+load_totals_ops_farmem=37637.45
+load_totals_ops_delta_pct=-12.31
+run_totals_ops_baseline=50330.75
+run_totals_ops_farmem=50346.30
+run_totals_ops_delta_pct=0.03
+run_p99_ms_baseline=0.055
+run_p99_ms_farmem=0.055
+run_p99_ms_delta_pct=0.00
+run_p999_ms_baseline=0.087
+run_p999_ms_farmem=0.079
+run_p999_ms_delta_pct=-9.20

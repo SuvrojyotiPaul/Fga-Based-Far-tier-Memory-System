@@ -1,0 +1,14 @@
+{
+  "baseline_ops_sec": 23787.05,
+  "farmem_ops_sec": 2532.46,
+  "ops_delta_pct": -89.35361888086165,
+  "baseline_p99_ms": 0.055,
+  "farmem_p99_ms": 6.015,
+  "p99_delta_pct": 10836.363636363636,
+  "farmem_faults_total": 35775,
+  "farmem_faults_get": 9286,
+  "farmem_faults_zero": 11777,
+  "farmem_faults_wp": 14712,
+  "farmem_evictions": 17000,
+  "farmem_puts": 11997
+}

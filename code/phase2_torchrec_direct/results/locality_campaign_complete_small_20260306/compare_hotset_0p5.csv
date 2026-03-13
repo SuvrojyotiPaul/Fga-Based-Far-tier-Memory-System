@@ -1,0 +1,3 @@
+num_tables,num_embeddings,embedding_dim,baseline_ebc_time_s,farmem_ebc_time_s,ebc_delta_pct,baseline_fused_time_s,farmem_fused_time_s,fused_delta_pct
+10,1024,32,0.022348800,0.023169532,3.672,0.006734693,0.006709063,-0.381
+10,8192,32,0.047463798,3.929370368,8178.668,0.009141212,0.009046619,-1.035

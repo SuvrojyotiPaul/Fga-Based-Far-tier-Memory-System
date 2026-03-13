@@ -1,0 +1,9 @@
+[farmem_direct] FPGA-backed pager allocator enabled
+11433:C 03 Mar 2026 07:42:19.767 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+11433:C 03 Mar 2026 07:42:19.767 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=11433, just started
+11433:C 03 Mar 2026 07:42:19.767 # Configuration loaded
+11433:M 03 Mar 2026 07:42:19.772 # Server initialized
+11433:M 03 Mar 2026 07:42:19.772 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+11433:M 03 Mar 2026 07:42:40.974 # User requested shutdown...
+11433:M 03 Mar 2026 07:42:40.974 # Redis is now ready to exit, bye bye...
+[farmem_direct_stats] faults_total=17213 faults_get=5407 faults_zero=5483 faults_wp=6323 evictions=9899 puts=6207 bytes_get=22147072 bytes_put=25423872 prefetched_pages=0 resident_cap_pages=1024 reserve_pages=32 high_watermark=992 prefetch_pages=0 arena_pages=131072 handler_failed=0 use_fpga_io=1 writeprotect_enabled=1

@@ -1,0 +1,49 @@
+Json file /home/paul/Memory project/phase2_memcached_direct/results/random_zipf_sweep_20260307_102634/raw/zipf_k80000_r3/farmem/run.json created...
+Writing results to stdout
+[RUN #1] Preparing benchmark client...
+[RUN #1] Launching threads now...
+connection dropped.
+Maximum reconnection attempts (0) exceeded for Connection dropped, triggering thread restart.
+Thread 0 finished due to connection failures, requesting restart.
+Restarting thread 0 (restart #1)...
+Thread 0 restarted successfully.
+[RUN #1 0%,   0 secs]  1 threads  1 conns:           0 ops,       0 (avg:       0) ops/sec, 0.00KB/sec (avg: 0.00KB/sec),  0.00 (avg:  0.00) msec latencyconnection dropped.
+Maximum reconnection attempts (0) exceeded for Connection dropped, triggering thread restart.
+Thread 0 finished due to connection failures, requesting restart.
+Restarting thread 0 (restart #2)...
+Thread 0 restarted successfully.
+[RUN #1 0%,   0 secs]  1 threads  1 conns:           0 ops,       0 (avg:       0) ops/sec, 0.00KB/sec (avg: 0.00KB/sec),  0.00 (avg:  0.00) msec latencyconnection dropped.
+Maximum reconnection attempts (0) exceeded for Connection dropped, triggering thread restart.
+Thread 0 finished due to connection failures, requesting restart.
+Restarting thread 0 (restart #3)...
+Thread 0 restarted successfully.
+[RUN #1 0%,   0 secs]  1 threads  1 conns:           0 ops,       0 (avg:       0) ops/sec, 0.00KB/sec (avg: 0.00KB/sec),  0.00 (avg:  0.00) msec latencyconnection dropped.
+Maximum reconnection attempts (0) exceeded for Connection dropped, triggering thread restart.
+Thread 0 finished due to connection failures, requesting restart.
+Restarting thread 0 (restart #4)...
+Thread 0 restarted successfully.
+[RUN #1 0%,   0 secs]  1 threads  1 conns:           0 ops,       0 (avg:       0) ops/sec, 0.00KB/sec (avg: 0.00KB/sec),  0.00 (avg:  0.00) msec latencyconnection dropped.
+Maximum reconnection attempts (0) exceeded for Connection dropped, triggering thread restart.
+Thread 0 finished due to connection failures, requesting restart.
+Restarting thread 0 (restart #5)...
+Thread 0 restarted successfully.
+[RUN #1 0%,   0 secs]  1 threads  1 conns:           0 ops,       0 (avg:       0) ops/sec, 0.00KB/sec (avg: 0.00KB/sec),  0.00 (avg:  0.00) msec latency[RUN #1 10%,   1 secs]  1 threads  1 conns:           0 ops,       0 (avg:       0) ops/sec, 0.00KB/sec (avg: 0.00KB/sec),  -nan (avg:  -nan) msec latency[RUN #1 20%,   2 secs]  1 threads  1 conns:           0 ops,       0 (avg:       0) ops/sec, 0.00KB/sec (avg: 0.00KB/sec),  -nan (avg:  -nan) msec latency[RUN #1 30%,   3 secs]  1 threads  1 conns:           0 ops,       0 (avg:       0) ops/sec, 0.00KB/sec (avg: 0.00KB/sec),  -nan (avg:  -nan) msec latency[RUN #1 40%,   4 secs]  1 threads  1 conns:          11 ops,      10 (avg:       2) ops/sec, 11.51KB/sec (avg: 2.88KB/sec), 288.79 (avg: 288.79) msec latencyconnection dropped.
+Maximum reconnection attempts (0) exceeded for Connection dropped, triggering thread restart.
+Thread 0 finished due to connection failures, requesting restart.
+[RUN #1 50%,   5 secs]  0 threads  1 conns 1 conn errors:          16 ops,      10 (avg:       3) ops/sec, 11.51KB/sec (avg: 3.34KB/sec), 288.79 (avg: 281.67) msec latency
+
+Saving JSON output file: /home/paul/Memory project/phase2_memcached_direct/results/random_zipf_sweep_20260307_102634/raw/zipf_k80000_r3/farmem/run.json
+Json file closed.
+1         Threads
+1         Connections per thread
+10        Seconds
+
+
+ALL STATS
+============================================================================================================================
+Type         Ops/sec     Hits/sec   Misses/sec    Avg. Latency     p50 Latency     p99 Latency   p99.9 Latency       KB/sec 
+----------------------------------------------------------------------------------------------------------------------------
+Sets            0.00          ---          ---      2238.46400      1327.10300      3162.11100      3162.11100         0.00 
+Gets            0.00         0.00         0.00         1.85286         0.08700         8.63900         8.63900         0.00 
+Waits           0.00          ---          ---             ---             ---             ---             ---          --- 
+Totals          0.00         0.00         0.00       281.42925         0.10300      3162.11100      3162.11100         0.00 

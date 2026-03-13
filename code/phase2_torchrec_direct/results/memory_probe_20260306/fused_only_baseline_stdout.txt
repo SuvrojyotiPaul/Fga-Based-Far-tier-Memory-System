@@ -1,0 +1,2 @@
+fused_only case num_embeddings=1024 time_avg=0.007560192499909135 time_std=0.000712648500098112
+fused_only case num_embeddings=8192 time_avg=0.009614958499923887 time_std=0.00040074250000543543

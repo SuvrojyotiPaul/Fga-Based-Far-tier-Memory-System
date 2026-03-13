@@ -1,0 +1,14 @@
+baseline_summary=./phase2_memtier_eval/results/sweep_quick/case_3_k80000_c32/baseline/summary.txt
+farmem_summary=./phase2_memtier_eval/results/sweep_quick/case_3_k80000_c32/farmem/summary.txt
+load_totals_ops_baseline=74087.88
+load_totals_ops_farmem=73197.12
+load_totals_ops_delta_pct=-1.20
+run_totals_ops_baseline=168218.50
+run_totals_ops_farmem=157521.36
+run_totals_ops_delta_pct=-6.36
+run_p99_ms_baseline=7.071
+run_p99_ms_farmem=7.967
+run_p99_ms_delta_pct=12.67
+run_p999_ms_baseline=8.383
+run_p999_ms_farmem=9.471
+run_p999_ms_delta_pct=12.98

@@ -1,0 +1,3 @@
+[farmem_direct] FPGA-backed pager allocator enabled
+W0307 00:55:06.907000 13893 torch/fx/_symbolic_trace.py:53] is_fx_tracing will return true for both fx.symbolic_trace and torch.export. Please use is_fx_tracing_symbolic_tracing() for specifically fx.symbolic_trace or torch.compiler.is_compiling() for specifically torch.export/compile.
+[farmem_direct_stats] faults_total=82034 faults_get=56 faults_zero=40961 faults_wp=41017 evictions=36954 puts=36954 bytes_get=229376 bytes_put=151363584 prefetched_pages=0 resident_cap_pages=4096 reserve_pages=32 high_watermark=4064 prefetch_pages=0 arena_pages=131072 handler_failed=0 use_fpga_io=1 writeprotect_enabled=1

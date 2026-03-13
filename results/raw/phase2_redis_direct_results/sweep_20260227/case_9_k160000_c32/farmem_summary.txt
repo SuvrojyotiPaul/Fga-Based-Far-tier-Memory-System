@@ -1,0 +1,17 @@
+mode=farmem
+redis_bin=./phase2_redis_direct/bin/redis-server-farmem
+port=6529
+keys=160000
+value_bytes=1024
+requests=80000
+bench_clients=1
+bench_pipeline=1
+set_rps=16204.17
+get_rps=17079.42
+fm_enable=1
+fm_threshold=1024
+fm_arena_mb=512
+fm_resident_cap_mb=32
+log_file=phase2_redis_direct/results/sweep_20260227/case_9_k160000_c32/farmem_redis.log
+set_csv=phase2_redis_direct/results/sweep_20260227/case_9_k160000_c32/farmem_set.csv
+get_csv=phase2_redis_direct/results/sweep_20260227/case_9_k160000_c32/farmem_get.csv

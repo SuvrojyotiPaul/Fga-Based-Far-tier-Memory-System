@@ -1,0 +1,14 @@
+baseline_summary=./phase2_memtier_eval/results/latest/baseline/summary.txt
+farmem_summary=./phase2_memtier_eval/results/latest/farmem/summary.txt
+load_totals_ops_baseline=73540.68
+load_totals_ops_farmem=72116.97
+load_totals_ops_delta_pct=-1.94
+run_totals_ops_baseline=166602.18
+run_totals_ops_farmem=153431.73
+run_totals_ops_delta_pct=-7.91
+run_p99_ms_baseline=7.423
+run_p99_ms_farmem=8.575
+run_p99_ms_delta_pct=15.52
+run_p999_ms_baseline=8.895
+run_p999_ms_farmem=10.623
+run_p999_ms_delta_pct=19.43

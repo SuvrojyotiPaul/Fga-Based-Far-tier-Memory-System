@@ -1,0 +1,13 @@
+mode=baseline
+redis_bin=/usr/bin/redis-server
+port=6526
+keys=160000
+value_bytes=1024
+requests=80000
+bench_clients=1
+bench_pipeline=1
+set_rps=18643.67
+get_rps=19115.89
+log_file=phase2_redis_direct/results/sweep_20260227/case_8_k160000_c16/baseline_redis.log
+set_csv=phase2_redis_direct/results/sweep_20260227/case_8_k160000_c16/baseline_set.csv
+get_csv=phase2_redis_direct/results/sweep_20260227/case_8_k160000_c16/baseline_get.csv

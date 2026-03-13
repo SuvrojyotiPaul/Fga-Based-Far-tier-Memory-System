@@ -1,0 +1,1 @@
+open failed: rc=-1001 msg=OpenBySerial failed: -1 | Operation failed without any additional information

@@ -1,0 +1,10 @@
+bench_config mode=ebc_comparison_scaling device=cpu epochs=2 batch_size=64 num_batches=8 dense_features=1024 hotset_fraction=1.0
+Running EBC vs. FusedEBC scaling experiment
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 1024, embedding_dim = 32:
+ebc_time = 0.027247922500009736 sec, fused_ebc_time = 0.007701455499997678 sec, speedup = 3.538022455627764
+farmem_direct moved_weights=10 module=EmbeddingBagCollection
+farmem_direct moved_weights=10 module=FusedEmbeddingBagCollection
+EBC num_tables = 10, num_embeddings = 8192, embedding_dim = 32:
+ebc_time = 3.935316041500002 sec, fused_ebc_time = 0.01019358899999645 sec, speedup = 386.0579469607194

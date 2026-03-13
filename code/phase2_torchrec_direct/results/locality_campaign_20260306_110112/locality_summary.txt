@@ -1,0 +1,9 @@
+TorchRec locality campaign summary
+cases=5
+fused_delta_pct mean=-2.305 min=-3.454 max=-0.864
+ebc_delta_pct mean=-2.168 min=-3.845 max=-0.129
+hotset=1.0 matched=12 fused_delta_pct=-0.864 ebc_delta_pct=-0.129 faults_total=0 evictions=0 puts=0
+hotset=0.5 matched=12 fused_delta_pct=-2.783 ebc_delta_pct=-2.584 faults_total=0 evictions=0 puts=0
+hotset=0.25 matched=12 fused_delta_pct=-2.847 ebc_delta_pct=-3.827 faults_total=0 evictions=0 puts=0
+hotset=0.1 matched=12 fused_delta_pct=-1.576 ebc_delta_pct=-0.455 faults_total=0 evictions=0 puts=0
+hotset=0.05 matched=12 fused_delta_pct=-3.454 ebc_delta_pct=-3.845 faults_total=0 evictions=0 puts=0

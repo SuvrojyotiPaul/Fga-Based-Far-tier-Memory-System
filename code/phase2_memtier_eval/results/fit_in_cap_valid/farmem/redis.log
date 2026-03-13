@@ -1,0 +1,9 @@
+[farmem_direct] userfaultfd unavailable; falling back to libc allocator path
+[farmem_direct_stats] faults_total=0 faults_get=0 faults_zero=0 evictions=0 puts=0 bytes_get=0 bytes_put=0 resident_cap_pages=16384 arena_pages=131072 handler_failed=0 use_fpga_io=1
+7332:C 28 Feb 2026 09:18:51.603 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+7332:C 28 Feb 2026 09:18:51.603 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=7332, just started
+7332:C 28 Feb 2026 09:18:51.603 # Configuration loaded
+7332:M 28 Feb 2026 09:18:51.605 # Server initialized
+7332:M 28 Feb 2026 09:18:51.605 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+7332:M 28 Feb 2026 09:19:02.803 # User requested shutdown...
+7332:M 28 Feb 2026 09:19:02.803 # Redis is now ready to exit, bye bye...

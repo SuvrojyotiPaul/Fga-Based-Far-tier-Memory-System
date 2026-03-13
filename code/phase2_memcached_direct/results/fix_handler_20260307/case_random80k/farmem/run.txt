@@ -1,0 +1,21 @@
+Json file /home/paul/Memory project/phase2_memcached_direct/results/fix_handler_20260307/case_random80k/farmem/run.json created...
+Writing results to stdout
+[RUN #1] Preparing benchmark client...
+[RUN #1] Launching threads now...
+[RUN #1 10%,   1 secs]  1 threads  1 conns:          34 ops,      33 (avg:      33) ops/sec, 35.71KB/sec (avg: 35.71KB/sec), 29.21 (avg: 29.21) msec latency[RUN #1 20%,   2 secs]  1 threads  1 conns:          55 ops,      20 (avg:      27) ops/sec, 22.08KB/sec (avg: 28.90KB/sec), 33.53 (avg: 30.86) msec latency[RUN #1 30%,   3 secs]  1 threads  1 conns:          82 ops,      26 (avg:      27) ops/sec, 28.37KB/sec (avg: 28.72KB/sec), 48.15 (avg: 36.55) msec latency[RUN #1 40%,   4 secs]  1 threads  1 conns:          99 ops,      16 (avg:      24) ops/sec, 17.88KB/sec (avg: 26.01KB/sec), 47.53 (avg: 38.44) msec latency[RUN #1 50%,   5 secs]  1 threads  1 conns:          99 ops,       0 (avg:      19) ops/sec, 0.00KB/sec (avg: 20.81KB/sec),  -nan (avg: 38.44) msec latency[RUN #1 60%,   6 secs]  1 threads  1 conns:         143 ops,      43 (avg:      23) ops/sec, 46.23KB/sec (avg: 25.04KB/sec), 41.86 (avg: 39.49) msec latency[RUN #1 70%,   7 secs]  1 threads  1 conns:         154 ops,      10 (avg:      21) ops/sec, 11.55KB/sec (avg: 23.12KB/sec), 84.60 (avg: 42.71) msec latency[RUN #1 80%,   8 secs]  1 threads  1 conns:         154 ops,       0 (avg:      19) ops/sec, 0.00KB/sec (avg: 20.23KB/sec),  -nan (avg: 42.71) msec latency[RUN #1 90%,   9 secs]  1 threads  1 conns:         165 ops,      10 (avg:      18) ops/sec, 11.56KB/sec (avg: 19.26KB/sec), 171.80 (avg: 51.32) msec latency[RUN #1 100%,  10 secs]  1 threads  1 conns:         187 ops,      21 (avg:      18) ops/sec, 23.12KB/sec (avg: 19.65KB/sec), 56.40 (avg: 51.92) msec latency[RUN #1 102%,  10 secs]  0 threads  1 conns:         188 ops,      21 (avg:      18) ops/sec, 23.12KB/sec (avg: 19.38KB/sec), 56.40 (avg: 54.21) msec latency
+
+Saving JSON output file: /home/paul/Memory project/phase2_memcached_direct/results/fix_handler_20260307/case_random80k/farmem/run.json
+Json file closed.
+1         Threads
+1         Connections per thread
+10        Seconds
+
+
+ALL STATS
+============================================================================================================================
+Type         Ops/sec     Hits/sec   Misses/sec    Avg. Latency     p50 Latency     p99 Latency   p99.9 Latency       KB/sec 
+----------------------------------------------------------------------------------------------------------------------------
+Sets            1.77          ---          ---       496.83556       270.33500      1826.81500      1826.81500         1.83 
+Gets           16.68        16.68         0.00         7.30024         7.35900        19.58300        21.50300        17.55 
+Waits           0.00          ---          ---             ---             ---             ---             ---          --- 
+Totals         18.44        16.68         0.00        54.17064         7.58300      1056.76700      1826.81500        19.38 
