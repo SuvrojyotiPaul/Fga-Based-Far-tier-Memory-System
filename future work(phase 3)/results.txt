@@ -1,0 +1,32 @@
+=== Starting detailed hotness_table testbench ===
+[75000] PASS: reset clears hotness[0] -> expected 0, got 0
+[75000] PASS: reset clears hotness[3] -> expected 0, got 0
+[75000] PASS: reset clears hotness[7] -> expected 0, got 0
+[630000] PASS: hotness[0] after touches -> expected 7, got 7
+[630000] PASS: hotness[1] after touches -> expected 6, got 6
+[630000] PASS: hotness[2] after touches -> expected 5, got 5
+[630000] PASS: hotness[3] after touches -> expected 4, got 4
+[630000] PASS: hotness[4] after touches -> expected 3, got 3
+[630000] PASS: hotness[5] after touches -> expected 2, got 2
+[630000] PASS: hotness[6] after touches -> expected 1, got 1
+[630000] PASS: hotness[7] untouched -> expected 0, got 0
+[640000] PASS: busy stays low before request is sampled -> expected 0, got 0
+[646000] PASS: busy asserts after cold request -> expected 1, got 1
+[646000] PASS: response is not valid while scan starts -> expected 0, got 0
+[746000] PASS: busy deasserts when response is produced -> expected 0, got 0
+[756000] PASS: response valid is a one-cycle pulse -> expected 0, got 0
+[756000] PASS: cold page picks unique minimum page 7 -> expected 7, got 7
+[760000] PASS: busy stays low before request is sampled -> expected 0, got 0
+[766000] PASS: busy asserts after cold request -> expected 1, got 1
+[766000] PASS: response is not valid while scan starts -> expected 0, got 0
+[866000] PASS: busy deasserts when response is produced -> expected 0, got 0
+[876000] PASS: response valid is a one-cycle pulse -> expected 0, got 0
+[876000] PASS: all-zero tie returns page 0 -> expected 0, got 0
+[880000] PASS: busy stays low before request is sampled -> expected 0, got 0
+[886000] PASS: busy asserts after cold request -> expected 1, got 1
+[886000] PASS: response is not valid while scan starts -> expected 0, got 0
+[986000] PASS: busy deasserts when response is produced -> expected 0, got 0
+[996000] PASS: response valid is a one-cycle pulse -> expected 0, got 0
+[996000] PASS: unique minimum returns page 3 -> expected 3, got 3
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_hotness_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
